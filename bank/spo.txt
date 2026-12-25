@@ -1,0 +1,100 @@
+E|How many players from one team are on a soccer field at the start of a match?|11|10|9|12
+E|How often are the Summer Olympic Games normally held?|Every 4 years|Every 2 years|Every 3 years|Every 5 years
+E|How many rings are on the Olympic flag?|5|4|6|7
+E|In which sport do players score touchdowns?|American football|Baseball|Basketball|Ice hockey
+E|Which sport is played at Wimbledon?|Tennis|Golf|Cricket|Rowing
+E|How many points is a basketball free throw worth?|1|2|3|4
+E|Which chess piece can move only diagonally?|Bishop|Rook|Knight|King
+E|Which sprinter from Jamaica set the 100 m world record of 9.58 seconds?|Usain Bolt|Yohan Blake|Asafa Powell|Carl Lewis
+E|What is the maximum score in ten-pin bowling?|300|200|250|400
+E|In golf, what is one stroke under par called?|Birdie|Bogey|Eagle|Albatross
+E|Which sport did Michael Jordan make his name in?|Basketball|Baseball|Golf|Boxing
+E|What color jersey does the overall leader of the Tour de France wear?|Yellow|Green|White|Polka dot
+E|Which country has won the most men's soccer World Cups through 2022?|Brazil|Germany|Italy|Argentina
+E|How many strikes make an out in baseball?|3|2|4|5
+E|Which sport uses a shuttlecock?|Badminton|Squash|Table tennis|Volleyball
+E|What is the most valuable piece to protect in chess?|King|Queen|Rook|Pawn
+E|How many squares are on a chessboard?|64|81|100|49
+E|Which boxer was born Cassius Clay?|Muhammad Ali|Joe Frazier|George Foreman|Mike Tyson
+E|Which game has properties called Boardwalk and Park Place?|Monopoly|Risk|Clue|The Game of Life
+E|In which sport would you perform a slam dunk?|Basketball|Volleyball|Tennis|Handball
+E|Serena Williams is a champion of which sport?|Tennis|Golf|Track|Swimming
+E|How many cards are in a standard deck without jokers?|52|48|54|50
+E|Which video game hero is an Italian plumber?|Mario|Sonic|Link|Pac-Man
+E|What is the distance of a marathon, approximately?|42.2 km (26.2 mi)|40 km (24.9 mi)|50 km (31.1 mi)|21.1 km (13.1 mi)
+E|In soccer, which card means a player is sent off?|Red|Yellow|Blue|Black
+E|Which swimmer has won the most Olympic gold medals?|Michael Phelps|Mark Spitz|Ian Thorpe|Ryan Lochte
+E|Which sport takes place in a ring with gloves and rounds?|Boxing|Judo|Fencing|Sumo
+E|How many players are on a basketball court per team?|5|6|7|4
+E|In which sport do teams compete for the Stanley Cup?|Ice hockey|Baseball|American football|Lacrosse
+E|In which country did sumo wrestling originate?|Japan|China|Mongolia|South Korea
+E|Which board game asks "who, where and with what weapon"?|Clue|Risk|Scrabble|Battleship
+E|How many holes are played in a standard round of golf?|18|9|12|21
+E|Which falling-block video game was created by Alexey Pajitnov?|Tetris|Pong|Breakout|Columns
+E|What do you call three strikes in a row in bowling?|Turkey|Hat-trick|Spare|Eagle
+M|Which country hosted the first modern Olympic Games in 1896?|Greece|France|United Kingdom|United States
+M|How many Grand Slam tennis tournaments are held each year?|4|3|5|6
+M|Which country won the 2010 men's soccer World Cup?|Spain|Netherlands|Germany|Italy
+M|In rugby union, how many points is a try worth?|5|4|6|3
+M|How many players does a baseball team field on defense?|9|10|8|11
+M|Which driver won seven Formula One titles, five of them with Ferrari?|Michael Schumacher|Lewis Hamilton|Ayrton Senna|Sebastian Vettel
+M|Which Grand Slam is played on clay?|French Open|US Open|Wimbledon|Australian Open
+M|In which city were the 2008 Summer Olympics held?|Beijing|Athens|London|Sydney
+M|Which team won the first Super Bowl, in 1967?|Green Bay Packers|Kansas City Chiefs|Dallas Cowboys|New York Jets
+M|What is the highest possible score with three darts?|180|150|170|501
+M|Which gymnast scored the first perfect 10 at the Olympics, in 1976?|Nadia Comăneci|Olga Korbut|Mary Lou Retton|Larisa Latynina
+M|In cricket, how many balls make up a standard over?|6|8|5|10
+M|What is a score of zero called in tennis?|Love|Nil|Duck|Blank
+M|How long is an Olympic swimming pool?|50 m|25 m|100 m|75 m
+M|Which country invented the martial art taekwondo?|Korea|Japan|China|Thailand
+M|In Scrabble, how many points is the letter Q worth in English?|10|8|5|4
+M|Who broke baseball's color line in 1947?|Jackie Robinson|Willie Mays|Hank Aaron|Satchel Paige
+M|Which event has ten disciplines over two days?|Decathlon|Heptathlon|Pentathlon|Triathlon
+M|In which sport is the Ryder Cup contested?|Golf|Sailing|Tennis|Polo
+M|How many pieces does each player start with in chess?|16|12|8|20
+M|Which country does the haka-performing All Blacks team represent?|New Zealand|Australia|Fiji|Samoa
+M|Which poker hand is the highest without wild cards?|Royal flush|Four of a kind|Full house|Straight
+M|Which cyclist was stripped of seven Tour de France titles?|Lance Armstrong|Jan Ullrich|Floyd Landis|Alberto Contador
+M|What is the length of a regulation NBA game, excluding overtime?|48 minutes|40 minutes|60 minutes|50 minutes
+M|In fencing, which weapon scores with the edge as well as the point?|Sabre|Foil|Épée|Rapier
+M|Which country hosted the 1994 men's soccer World Cup?|United States|Mexico|Italy|France
+M|Which baseball stadium has the Green Monster?|Fenway Park|Wrigley Field|Yankee Stadium|Dodger Stadium
+M|What is the term for scoring three goals in one soccer match?|Hat-trick|Treble|Triple crown|Brace
+M|Which winter sport combines cross-country skiing and rifle shooting?|Biathlon|Nordic combined|Skeleton|Curling
+M|In which sport might you see a scrum?|Rugby|Field hockey|Water polo|Handball
+M|Which golfer won the 1997 Masters by 12 strokes?|Tiger Woods|Phil Mickelson|Nick Faldo|Greg Norman
+M|What number is directly opposite 6 on a standard die?|1|2|5|3
+M|Which ancient board game uses black and white stones on a 19×19 grid?|Go|Mancala|Xiangqi|Backgammon
+H|Which computer beat Garry Kasparov in a 1997 match?|Deep Blue|Deep Thought|AlphaZero|Fritz
+H|Who was the first man to run a mile in under four minutes?|Roger Bannister|John Landy|Sebastian Coe|Paavo Nurmi
+H|Which country won the first men's soccer World Cup, in 1930?|Uruguay|Argentina|Brazil|Italy
+H|Which horse won the 1973 Belmont Stakes by 31 lengths?|Secretariat|Seattle Slew|Affirmed|Man o' War
+H|Who scored 100 points in a single NBA game in 1962?|Wilt Chamberlain|Bill Russell|Kareem Abdul-Jabbar|Oscar Robertson
+H|What was Don Bradman's Test batting average?|99.94|87.50|100.00|92.36
+H|Which athlete won four gold medals at the 1936 Berlin Olympics?|Jesse Owens|Carl Lewis|Paavo Nurmi|Jim Thorpe
+H|What is the heaviest weight class traditionally contested in boxing?|Heavyweight|Cruiserweight|Light heavyweight|Middleweight
+H|Which Ethiopian won the 1960 Olympic marathon running barefoot?|Abebe Bikila|Haile Gebrselassie|Mamo Wolde|Kenenisa Bekele
+H|In chess, which opening starts 1.e4 c5?|Sicilian Defense|French Defense|Caro-Kann Defense|Ruy Lopez
+H|Which chess opening starts 1.e4 e6?|French Defense|Pirc Defense|Sicilian Defense|Scandinavian Defense
+H|Who won the men's singles calendar Grand Slam twice?|Rod Laver|Don Budge|Björn Borg|Roy Emerson
+H|Which city hosted the 1968 Summer Olympics, where Bob Beamon set his long jump record?|Mexico City|Munich|Tokyo|Montreal
+H|In curling, what is the target area called?|House|Button|Hog|Sheet
+H|What is the maximum possible break in snooker without a free ball?|147|155|180|136
+H|Which player scored the "Hand of God" goal?|Diego Maradona|Pelé|Lionel Messi|Mario Kempes
+H|Which footballer won three men's World Cups as a player?|Pelé|Cafu|Garrincha|Franz Beckenbauer
+H|What is the minimum number of points needed to win a standard tennis tiebreak?|7|6|10|5
+H|Which trophy is awarded for Test cricket between England and Australia?|The Ashes|Border–Gavaskar Trophy|Wisden Trophy|Frank Worrell Trophy
+H|How many dominoes are in a double-six set?|28|21|36|32
+H|Which Formula One driver won three titles and died at Imola in 1994?|Ayrton Senna|Alain Prost|Niki Lauda|Nelson Piquet
+H|In which event did Dick Fosbury revolutionize technique in 1968?|High jump|Pole vault|Long jump|Triple jump
+H|Which team did Jordan's Bulls beat in the 1998 NBA Finals?|Utah Jazz|Seattle SuperSonics|Phoenix Suns|Los Angeles Lakers
+H|Which country has won the most Olympic gold medals in table tennis?|China|South Korea|Japan|Sweden
+H|How many points is the brown ball worth in snooker?|4|3|5|6
+H|Which race forms a Triple Crown with the Kentucky Derby and Belmont Stakes?|Preakness Stakes|Travers Stakes|Breeders' Cup Classic|Arlington Million
+H|Who beat Bobby Riggs in tennis's 1973 "Battle of the Sexes"?|Billie Jean King|Margaret Court|Chris Evert|Martina Navratilova
+H|Which chess world champion did Bobby Fischer defeat in 1972?|Boris Spassky|Tigran Petrosian|Anatoly Karpov|Mikhail Tal
+H|Which trophy, first won in 1851, is contested by sailing teams?|America's Cup|Davis Cup|Webb Ellis Cup|Claret Jug
+H|Which three sports make up a triathlon, in order?|Swim, bike, run|Run, bike, swim|Bike, swim, run|Swim, run, bike
+H|In bridge, how many tricks are there in each deal?|13|12|10|26
+H|Which nation did Eric Cantona play for?|France|Belgium|Italy|Switzerland
+H|What is the diameter of a basketball hoop?|18 inches|16 inches|20 inches|24 inches

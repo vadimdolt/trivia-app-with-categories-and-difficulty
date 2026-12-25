@@ -1,0 +1,100 @@
+E|Which band released Abbey Road?|The Beatles|The Rolling Stones|Pink Floyd|The Who
+E|Who is known as the King of Pop?|Michael Jackson|Elvis Presley|Prince|Stevie Wonder
+E|Who directed Jaws and E.T.?|Steven Spielberg|George Lucas|James Cameron|Ridley Scott
+E|In The Lion King, what is the name of Simba's father?|Mufasa|Scar|Zazu|Rafiki
+E|Which TV series follows six New Yorkers who meet at Central Perk?|Friends|Seinfeld|How I Met Your Mother|Cheers
+E|How many strings does a standard guitar have?|6|4|8|5
+E|Which singer released the album 1989 in 2014?|Taylor Swift|Katy Perry|Adele|Ariana Grande
+E|Who is Luke Skywalker's father?|Darth Vader|Obi-Wan Kenobi|Emperor Palpatine|Han Solo
+E|Which Disney film features the song "Let It Go"?|Frozen|Moana|Tangled|Brave
+E|What is the name of the toy cowboy in Toy Story?|Woody|Buzz|Rex|Hamm
+E|Which rock star was lead singer of Queen?|Freddie Mercury|David Bowie|Mick Jagger|Robert Plant
+E|Which cartoon family lives in Springfield at 742 Evergreen Terrace?|The Simpsons|The Griffins|The Flintstones|The Jetsons
+E|How many keys does a standard piano have?|88|76|61|96
+E|Which actor played Jack in the 1997 film Titanic?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Johnny Depp
+E|Which superhero is Bruce Wayne?|Batman|Superman|Iron Man|Spider-Man
+E|Which Swedish group sang Dancing Queen?|ABBA|Roxette|Ace of Base|Europe
+E|Which film series features a DeLorean time machine?|Back to the Future|Terminator|Bill & Ted|Men in Black
+E|Which composer became deaf but still wrote his Ninth Symphony?|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Johann Sebastian Bach|Franz Schubert
+E|What color pill does Neo take in The Matrix?|Red|Blue|Green|Yellow
+E|Who sang Rolling in the Deep?|Adele|Amy Winehouse|Duffy|Beyoncé
+E|Which kingdom-filled fantasy series includes House Stark and House Lannister?|Game of Thrones|The Witcher|Vikings|The Crown
+E|What is the name of the wizarding school in Harry Potter?|Hogwarts|Beauxbatons|Durmstrang|Ilvermorny
+E|Which film character says "I'll be back" in 1984?|The Terminator|Rocky Balboa|RoboCop|John McClane
+E|Which singer was known as The King of Rock and Roll?|Elvis Presley|Chuck Berry|Little Richard|Buddy Holly
+E|Who voices the Genie in Disney's 1992 Aladdin?|Robin Williams|Eddie Murphy|Jim Carrey|Billy Crystal
+E|What fish is Nemo in Finding Nemo?|Clownfish|Blue tang|Angelfish|Goldfish
+E|Which secret agent has the code number 007?|James Bond|Jason Bourne|Ethan Hunt|Austin Powers
+E|Which instrument has a bow, four strings and is held under the chin?|Violin|Cello|Harp|Mandolin
+E|In which TV show does a chemistry teacher become a drug maker?|Breaking Bad|Ozark|The Wire|Narcos
+E|Which band recorded Bohemian Rhapsody?|Queen|Led Zeppelin|Genesis|Deep Purple
+E|Who plays Iron Man in the Marvel Cinematic Universe?|Robert Downey Jr.|Chris Evans|Chris Hemsworth|Mark Ruffalo
+E|What sort of creature is Shrek?|Ogre|Troll|Giant|Goblin
+E|Which singer had a hit with Like a Virgin?|Madonna|Cher|Cyndi Lauper|Whitney Houston
+E|What is the name of SpongeBob's starfish friend?|Patrick|Squidward|Sandy|Plankton
+M|Who directed Pulp Fiction?|Quentin Tarantino|Martin Scorsese|Guy Ritchie|David Fincher
+M|Which album by Pink Floyd features a prism on its cover?|The Dark Side of the Moon|The Wall|Wish You Were Here|Animals
+M|Who composed The Four Seasons?|Antonio Vivaldi|George Frideric Handel|Johann Sebastian Bach|Arcangelo Corelli
+M|Which film won the first Best Picture Oscar for a non-English-language film?|Parasite|Roma|Crouching Tiger, Hidden Dragon|Life Is Beautiful
+M|Who directed Psycho and Vertigo?|Alfred Hitchcock|Orson Welles|Billy Wilder|Stanley Kubrick
+M|Which jazz trumpeter recorded Kind of Blue?|Miles Davis|Louis Armstrong|Dizzy Gillespie|Chet Baker
+M|Which actor won an Oscar for playing the Joker in The Dark Knight?|Heath Ledger|Jack Nicholson|Joaquin Phoenix|Jared Leto
+M|Which musical tells the story of a US founding father through hip-hop?|Hamilton|1776|Rent|In the Heights
+M|Who composed the scores for Star Wars, Jaws and Jurassic Park?|John Williams|Hans Zimmer|Howard Shore|Danny Elfman
+M|Which TV drama follows the Roy family and its media company?|Succession|Billions|Dynasty|Empire
+M|Which Mozart opera features the Queen of the Night?|The Magic Flute|Don Giovanni|The Marriage of Figaro|Così fan tutte
+M|Who sang Respect in a famous 1967 recording?|Aretha Franklin|Diana Ross|Etta James|Nina Simone
+M|Which band's albums include OK Computer and Kid A?|Radiohead|Coldplay|Blur|Muse
+M|Which studio made Spirited Away?|Studio Ghibli|Toei Animation|Madhouse|Kyoto Animation
+M|Who directed The Godfather?|Francis Ford Coppola|Martin Scorsese|Brian De Palma|Sergio Leone
+M|Which reggae artist recorded No Woman, No Cry?|Bob Marley|Peter Tosh|Jimmy Cliff|Shaggy
+M|Which Tchaikovsky ballet features the Sugar Plum Fairy?|The Nutcracker|Swan Lake|The Sleeping Beauty|Giselle
+M|In The Wire, which US city is the setting?|Baltimore|Philadelphia|Chicago|Detroit
+M|Which guitarist famously played The Star-Spangled Banner at Woodstock?|Jimi Hendrix|Eric Clapton|Carlos Santana|Pete Townshend
+M|Which actress starred in Breakfast at Tiffany's?|Audrey Hepburn|Grace Kelly|Katharine Hepburn|Marilyn Monroe
+M|What musical term means gradually getting louder?|Crescendo|Diminuendo|Staccato|Adagio
+M|Which film features the line "Here's looking at you, kid"?|Casablanca|Citizen Kane|The Maltese Falcon|Gone with the Wind
+M|Which Fleetwood Mac album was released in 1977?|Rumours|Tusk|Mirage|Tango in the Night
+M|Which film trilogy did Peter Jackson release from 2001 to 2003?|The Lord of the Rings|The Matrix|Pirates of the Caribbean|The Hobbit
+M|Who wrote the musicals Cats and The Phantom of the Opera?|Andrew Lloyd Webber|Stephen Sondheim|Claude-Michel Schönberg|Lin-Manuel Miranda
+M|Which band did Kurt Cobain front?|Nirvana|Pearl Jam|Soundgarden|Alice in Chains
+M|Which HBO series centers on New Jersey mob boss Tony?|The Sopranos|Boardwalk Empire|The Wire|Oz
+M|Who directed Inception and Interstellar?|Christopher Nolan|Denis Villeneuve|Ridley Scott|David Fincher
+M|Which Icelandic singer released Homogenic and Vespertine?|Björk|Emilíana Torrini|Laufey|Sigur Rós
+M|Which 1941 film tells of a newspaper magnate whose last word is "Rosebud"?|Citizen Kane|The Big Sleep|Sunset Boulevard|All the King's Men
+M|Which rapper won the 2018 Pulitzer Prize for Music?|Kendrick Lamar|Jay-Z|Kanye West|J. Cole
+M|Which family of instruments does the saxophone belong to?|Woodwind|Brass|Percussion|Strings
+M|Which singer was born Stefani Germanotta?|Lady Gaga|Pink|Kesha|Lana Del Rey
+H|Who directed Seven Samurai and Rashomon?|Akira Kurosawa|Yasujirō Ozu|Kenji Mizoguchi|Hayao Miyazaki
+H|Which composer wrote The Rite of Spring?|Igor Stravinsky|Sergei Prokofiev|Dmitri Shostakovich|Claude Debussy
+H|Which Fritz Lang film of 1927 depicts a futuristic divided city?|Metropolis|M|Nosferatu|The Cabinet of Dr. Caligari
+H|Who composed the four-opera Ring cycle?|Richard Wagner|Giuseppe Verdi|Richard Strauss|Giacomo Puccini
+H|Which film won Best Picture for 1994?|Forrest Gump|Pulp Fiction|The Shawshank Redemption|Quiz Show
+H|Who directed The Seventh Seal?|Ingmar Bergman|Carl Theodor Dreyer|Federico Fellini|Andrei Tarkovsky
+H|Who composed Rhapsody in Blue?|George Gershwin|Aaron Copland|Leonard Bernstein|Duke Ellington
+H|Which saxophonist recorded A Love Supreme?|John Coltrane|Charlie Parker|Sonny Rollins|Stan Getz
+H|Which director made 8½ and La Dolce Vita?|Federico Fellini|Michelangelo Antonioni|Vittorio De Sica|Roberto Rossellini
+H|Which composer wrote the Brandenburg Concertos?|Johann Sebastian Bach|George Frideric Handel|Georg Philipp Telemann|Antonio Vivaldi
+H|What is the interval between two notes with a frequency ratio of 2:1?|Octave|Perfect fifth|Major third|Perfect fourth
+H|Which actor has won three Best Actor Oscars, including for Lincoln?|Daniel Day-Lewis|Jack Nicholson|Tom Hanks|Sean Penn
+H|Which early synth group released Autobahn and Trans-Europe Express?|Kraftwerk|Tangerine Dream|Can|Neu!
+H|Who wrote the opera Tosca?|Giacomo Puccini|Giuseppe Verdi|Gioachino Rossini|Gaetano Donizetti
+H|Which Godard film helped launch the French New Wave in 1960?|Breathless|The 400 Blows|Jules and Jim|Hiroshima mon amour
+H|Which Beatles album came first?|Please Please Me|With the Beatles|Rubber Soul|Help!
+H|Which band released Unknown Pleasures in 1979?|Joy Division|The Cure|Siouxsie and the Banshees|Wire
+H|Who directed 2001: A Space Odyssey?|Stanley Kubrick|Ridley Scott|Andrei Tarkovsky|Robert Wise
+H|Which composer wrote the piano pieces called Gymnopédies?|Erik Satie|Claude Debussy|Maurice Ravel|Gabriel Fauré
+H|Who created the TV series The Twilight Zone?|Rod Serling|Gene Roddenberry|Alfred Hitchcock|Irwin Allen
+H|Which singer recorded Strange Fruit in 1939?|Billie Holiday|Ella Fitzgerald|Bessie Smith|Sarah Vaughan
+H|Which film features the replicant Roy Batty and his "tears in rain" speech?|Blade Runner|Alien|Westworld|Total Recall
+H|Who composed the opera Carmen?|Georges Bizet|Charles Gounod|Jules Massenet|Jacques Offenbach
+H|Which country does the musical style fado come from?|Portugal|Brazil|Spain|Argentina
+H|Who was the first woman to win the Oscar for Best Director?|Kathryn Bigelow|Jane Campion|Sofia Coppola|Chloé Zhao
+H|Which Finnish composer wrote Finlandia?|Jean Sibelius|Edvard Grieg|Carl Nielsen|Einojuhani Rautavaara
+H|Which album did The Beach Boys release in 1966?|Pet Sounds|Surf's Up|Surfer Girl|Sunflower
+H|Who composed Symphonie fantastique?|Hector Berlioz|Franz Liszt|Camille Saint-Saëns|César Franck
+H|Which director made In the Mood for Love?|Wong Kar-wai|Zhang Yimou|Ang Lee|Hou Hsiao-hsien
+H|What does the tempo marking "largo" mean?|Very slow and broad|Fast and lively|At a walking pace|Gradually faster
+H|Which Lerner and Loewe musical is based on Shaw's Pygmalion?|My Fair Lady|Camelot|Gigi|Brigadoon
+H|Which Italian composer wrote the score for The Good, the Bad and the Ugly?|Ennio Morricone|Nino Rota|Luis Bacalov|Riz Ortolani
+H|Which silent-film star co-founded United Artists and played the Tramp?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Douglas Fairbanks

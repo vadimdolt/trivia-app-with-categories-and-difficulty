@@ -1,0 +1,100 @@
+E|What does CEO stand for?|Chief Executive Officer|Central Executive Office|Chief Economic Officer|Corporate Earnings Officer
+E|What is the currency of Japan?|Yen|Won|Yuan|Ringgit
+E|Which company was founded by Jeff Bezos as an online bookstore?|Amazon|eBay|Google|Netflix
+E|What do we call a general rise in prices over time?|Inflation|Deflation|Recession|Dividend
+E|What is money left after subtracting costs from revenue called?|Profit|Turnover|Debt|Equity
+E|Which street is the symbol of the US financial industry?|Wall Street|Madison Avenue|Fifth Avenue|Pennsylvania Avenue
+E|Which currency is used in Germany, France and Italy?|Euro|Franc|Mark|Pound
+E|What does GDP stand for?|Gross Domestic Product|General Domestic Price|Global Development Plan|Gross Debt Percentage
+E|What is a share of ownership in a company called?|Stock|Bond|Loan|Coupon
+E|Which company's logo is a set of golden arches?|McDonald's|Burger King|Wendy's|Subway
+E|What does a bank charge you for borrowing money?|Interest|Dividend|Salary|Tariff
+E|Which Swedish company sells flat-pack furniture?|IKEA|Volvo|H&M|Ericsson
+E|What is a tax on imported goods called?|Tariff|Subsidy|Excise credit|Dividend
+E|Which electric car company is Elon Musk best known for leading?|Tesla|Rivian|Lucid|Polestar
+E|What does ATM stand for in banking?|Automated Teller Machine|Automatic Transfer Money|Account Transaction Manager|Authorized Till Machine
+E|What is the currency of the United Kingdom?|Pound sterling|Euro|Dollar|Krone
+E|What do supply and demand together determine in a market?|Price|Tax rates|Weather|Product safety
+E|What is a plan for income and spending called?|Budget|Invoice|Receipt|Audit
+E|What sportswear company uses the swoosh logo?|Nike|Adidas|Puma|Reebok
+E|What is it called when a single company dominates a market with no competition?|Monopoly|Oligopoly|Cooperative|Partnership
+E|What does "B2B" mean?|Business to business|Back to basics|Buyer to bank|Budget to budget
+E|Which company makes Coca-Cola's main rival cola?|PepsiCo|Nestlé|Unilever|Danone
+E|What document lists goods or services and requests payment?|Invoice|Contract|Résumé|Prospectus
+E|What do you call money paid regularly to shareholders from profits?|Dividend|Interest|Premium|Rent
+E|What is the currency of India?|Rupee|Rial|Rand|Baht
+E|What does "IPO" stand for?|Initial Public Offering|International Purchase Order|Internal Profit Outlook|Investor Portfolio Option
+E|Who pays an insurance premium?|The policyholder|The insurer|The government|The claims adjuster
+E|What is a person who starts a business called?|Entrepreneur|Auditor|Trustee|Broker
+E|What is a sustained fall in economic activity called?|Recession|Expansion|Merger|Surplus
+E|What does "HR" stand for in a company?|Human Resources|High Returns|Head Registry|Hiring Requests
+E|What is an asset promised to a lender as security called?|Collateral|Capital|Commission|Credit
+E|What is the joining of two companies into one called?|Merger|Spin-off|Franchise|Liquidation
+E|Which of these countries does not use the euro?|Switzerland|Austria|Ireland|Finland
+E|If you buy at $80 and sell at $100, what is your gain?|$20|$180|$25|$80
+M|Who wrote The Wealth of Nations?|Adam Smith|John Maynard Keynes|Karl Marx|David Ricardo
+M|What does EBITDA leave out of earnings?|Interest, taxes, depreciation and amortization|Income, tariffs, debt and assets|Interest, turnover, dividends and advertising|Inventory, taxes, debt and accruals
+M|Which institution sets monetary policy in the United States?|Federal Reserve|Treasury Department|SEC|World Bank
+M|What is a bear market?|A prolonged fall in prices|A prolonged rise in prices|A market for commodities|A market closed to foreigners
+M|What is opportunity cost?|The value of the next best alternative given up|The cost of starting a business|The price of an option contract|A discount for early payment
+M|Which accounting equation is correct?|Assets = Liabilities + Equity|Assets = Revenue − Expenses|Equity = Assets + Liabilities|Liabilities = Cash + Equity
+M|What does a P/E ratio compare?|Share price to earnings per share|Profit to equity|Price to expenses|Payables to equity
+M|Which financial statement shows a company's position at a single point in time?|Balance sheet|Income statement|Cash flow statement|Budget forecast
+M|What does SWOT stand for?|Strengths, Weaknesses, Opportunities, Threats|Sales, Work, Operations, Technology|Strategy, Wealth, Output, Targets|Systems, Workflows, Objectives, Timelines
+M|What is short selling?|Selling borrowed shares hoping to buy them back cheaper|Selling shares within a day|Selling a small company|Selling at below cost to gain share
+M|Which company pioneered the moving assembly line for cars in 1913?|Ford|General Motors|Toyota|Mercedes-Benz
+M|Which fund invests in young, high-growth companies in return for equity?|Venture capital fund|Money market fund|Index fund|Pension fund
+M|What is diversification meant to reduce?|Risk from any single investment|Taxes owed|Inflation|Trading volume
+M|What is a "blue chip" company?|A large, established and financially sound company|A new tech company|A company owned by the state|A casino operator
+M|What does working capital equal?|Current assets minus current liabilities|Total assets minus total debt|Revenue minus payroll|Cash plus long-term debt
+M|What does KPI stand for?|Key Performance Indicator|Known Profit Index|Key Product Investment|Known Process Improvement
+M|What is a leveraged buyout mainly funded with?|Borrowed money|Government grants|Customer deposits|Employee bonuses
+M|Which company did Warren Buffett build into an investment conglomerate?|Berkshire Hathaway|BlackRock|Vanguard|Bridgewater
+M|What is churn in a subscription business?|The rate at which customers leave|The cost of winning a customer|The speed of hiring|Growth in revenue per user
+M|What is a progressive tax?|One whose rate rises with income|One that is the same for all|One whose rate falls with income|One charged only on imports
+M|Which organization regulates US securities markets?|SEC|FDA|FTC|IRS
+M|What is quantitative easing?|A central bank buying assets to add money to the economy|A government cutting staff|A bank lowering credit scores|A company issuing new shares
+M|What does an NPV above zero suggest about a project?|It is expected to add value|It will never pay back|It has no risk|It needs no funding
+M|What is depreciation?|Spreading an asset's cost over its useful life|A cash payment to suppliers|A tax on profits|A fall in staff numbers
+M|What does a yield curve plot?|Bond yields against maturity|Share prices against volume|Inflation against employment|Crop output against price
+M|What happens to a fixed-rate bond's price when market interest rates rise?|It falls|It rises|It stays the same|It doubles
+M|Which group of oil-exporting countries was founded in Baghdad in 1960?|OPEC|NAFTA|ASEAN|G7
+M|What is a franchise?|A license to run a business under another firm's brand|A type of government bond|A merger of equals|A worker-owned firm
+M|What is a public good?|Something non-excludable and non-rival|Something sold in public|Something made by a listed company|Something with a price cap
+M|What does "ROI" measure?|Return relative to cost|Rate of inflation|Risk of insolvency|Revenue over income
+M|What is the term for a market dominated by a few firms?|Oligopoly|Monopoly|Monopsony|Perfect competition
+M|Which Japanese carmaker is known for lean manufacturing and kanban?|Toyota|Honda|Nissan|Mazda
+M|What is goodwill on a balance sheet?|The premium paid over fair value of net assets in an acquisition|Charitable donations|Customer satisfaction scores|Unpaid staff bonuses
+H|What does a Gini coefficient measure?|Inequality|Inflation|Productivity|Trade openness
+H|What does Goodhart's law say?|When a measure becomes a target, it stops being a good measure|Bad money drives out good|Work expands to fill the time available|Demand falls as price rises
+H|What does Gresham's law say?|Bad money drives out good|Supply creates its own demand|Wages fall to subsistence|Profits tend to zero
+H|What is a Giffen good?|One whose demand rises when its price rises, due to income effects|A luxury status good|A good with no substitutes|A good supplied by the state
+H|What is a monopsony?|A market with a single dominant buyer|A market with a single seller|A market with two sellers|A market with no buyers
+H|Which formula gives gross margin percentage?|(Revenue − COGS) ÷ Revenue|(Revenue − COGS) ÷ COGS|Net income ÷ Revenue|Revenue ÷ COGS
+H|What does beta measure in finance?|A stock's volatility relative to the market|A bond's credit risk|A firm's growth rate|A fund's annual fee
+H|Which 1944 conference created the IMF and World Bank?|Bretton Woods|Yalta|Potsdam|Dumbarton Oaks
+H|What does the Sharpe ratio measure?|Excess return per unit of risk|Debt relative to equity|Dividend relative to price|Sales relative to assets
+H|Which economist wrote The General Theory of Employment, Interest and Money?|John Maynard Keynes|Milton Friedman|Friedrich Hayek|Joseph Schumpeter
+H|Who popularized the term "creative destruction"?|Joseph Schumpeter|Karl Marx|Thorstein Veblen|Irving Fisher
+H|What is stagflation?|High inflation with weak growth and high unemployment|Low inflation with fast growth|Falling prices with full employment|Rapid growth with rising wages
+H|What is moral hazard?|Taking more risk because someone else bears the cost|Refusing unethical investments|Hidden quality before a sale|Fraud by an auditor
+H|What problem does Akerlof's "Market for Lemons" describe?|Information asymmetry|Price fixing|Crop shortages|Currency risk
+H|What does the Phillips curve relate?|Inflation and unemployment|Tax rates and revenue|Income and inequality|Savings and investment
+H|What does the Laffer curve relate?|Tax rates and tax revenue|Inflation and unemployment|Price and quantity|Risk and return
+H|Which framework did Michael Porter publish in 1979?|Five Forces|BCG matrix|Balanced Scorecard|7S framework
+H|Who developed the balanced scorecard?|Kaplan and Norton|Porter and Kramer|Prahalad and Hamel|Hammer and Champy
+H|In the BCG matrix, what is a business with high share in a low-growth market?|Cash cow|Star|Dog|Question mark
+H|What does the Black–Scholes model price?|Options|Real estate|Currencies in the spot market|Insurance claims
+H|Which bank's 2008 collapse was the largest US bankruptcy filing?|Lehman Brothers|Bear Stearns|Merrill Lynch|Washington Mutual
+H|Which energy company collapsed in a 2001 accounting scandal?|Enron|WorldCom|Tyco|Halliburton
+H|Which principle did Pareto's name become attached to?|80/20 rule|Invisible hand|Comparative advantage|Efficient market hypothesis
+H|Which economist developed comparative advantage?|David Ricardo|Thomas Malthus|Alfred Marshall|John Stuart Mill
+H|A company has revenue of $500M and EBITDA of $75M. What is its EBITDA margin?|15%|12.5%|17.5%|6.7%
+H|What is a poison pill?|A defense against hostile takeover|A toxic loan product|A failed product launch|An executive exit payment
+H|What is the rule of 72 used to estimate?|Years for money to double|Maximum safe debt|Retirement age|Break-even volume
+H|What multiple is an acquisition price of $240M on $20M of EBITDA?|12x|10x|8x|14x
+H|If demand falls 20% when price rises 10%, what is the price elasticity?|−2.0|−0.5|−0.2|−10
+H|What is the main job of a covenant in a loan agreement?|To set conditions the borrower must keep|To fix the exchange rate|To transfer ownership|To guarantee a dividend
+H|Which Dutch bulb craze peaked in 1637?|Tulip mania|Daffodil bubble|Hyacinth panic|Orchid fever
+H|Who wrote Capital in the Twenty-First Century?|Thomas Piketty|Paul Krugman|Joseph Stiglitz|Amartya Sen
+H|In an auction, what is the tendency for the winning bidder to overpay called?|Winner's curse|Free-rider problem|Liquidity trap|Dutch disease

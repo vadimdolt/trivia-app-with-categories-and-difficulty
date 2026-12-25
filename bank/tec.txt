@@ -1,0 +1,100 @@
+E|What does "www" stand for in a web address?|World Wide Web|Wide World Web|World Web Wide|Web Wide World
+E|Which company makes the iPhone?|Apple|Samsung|Google|Nokia
+E|What does CPU stand for?|Central Processing Unit|Computer Power Unit|Central Program Utility|Core Processing Usage
+E|Who co-founded Microsoft with Paul Allen?|Bill Gates|Steve Jobs|Larry Page|Steve Wozniak
+E|How many bits are in a byte?|8|4|16|10
+E|What is the name of Google's mobile operating system?|Android|iOS|Symbian|Windows Phone
+E|What does USB stand for?|Universal Serial Bus|United System Board|Universal System Backup|Unified Serial Bit
+E|Which device is used to move a pointer on a computer screen?|Mouse|Printer|Scanner|Modem
+E|What does "PDF" stand for?|Portable Document Format|Printed Data File|Personal Document Folder|Public Data Format
+E|Who is credited with patenting the telephone in 1876?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi
+E|Which brothers made the first powered airplane flight in 1903?|Wright brothers|Montgolfier brothers|Lumière brothers|Warner brothers
+E|What do you call unwanted bulk email?|Spam|Cookies|Cache|Malware
+E|Which company developed the Windows operating system?|Microsoft|Apple|IBM|Intel
+E|What number system do computers use at the lowest level?|Binary|Decimal|Roman|Hexagonal
+E|What does GPS stand for?|Global Positioning System|General Position Satellite|Global Phone Service|Geographic Plotting System
+E|What does "Wi-Fi" let devices do?|Connect to a network wirelessly|Charge without a cable|Print in color|Store more photos
+E|Which keyboard shortcut usually copies selected text on Windows?|Ctrl+C|Ctrl+V|Ctrl+Z|Ctrl+P
+E|What is the main circuit board of a computer called?|Motherboard|Hard drive|Graphics card|Power supply
+E|Who developed a practical commercial light bulb in 1879?|Thomas Edison|Benjamin Franklin|Michael Faraday|James Watt
+E|Which company runs the search engine Bing?|Microsoft|Yahoo|Amazon|Meta
+E|What does AI stand for in computing?|Artificial Intelligence|Automated Internet|Advanced Interface|Analog Input
+E|What is a program that spreads by attaching itself to other files called?|Virus|Firewall|Browser|Driver
+E|What does "HTTP" mainly transfer?|Web pages|Electricity|Phone calls|Radio signals
+E|Which social network was started by Mark Zuckerberg at Harvard?|Facebook|Twitter|LinkedIn|Myspace
+E|What do QR codes store?|Data in a square pattern|Sound waves|Magnetic charge|Fingerprints
+E|What type of storage has no moving parts?|Solid-state drive|Hard disk drive|Floppy disk drive|CD-ROM drive
+E|Which device connects a home network to the internet?|Router|Monitor|Keyboard|Webcam
+E|What is Bluetooth used for?|Short-range wireless connections|Satellite navigation|Long-distance calls|Data backup
+E|Johannes Gutenberg is famous for which European innovation?|Movable-type printing press|Steam engine|Telescope|Compass
+E|What does "VR" stand for?|Virtual Reality|Video Recording|Visual Render|Variable Resolution
+E|Which company is known for the Photoshop image editor?|Adobe|Corel|Autodesk|Canva
+E|What does a solar panel produce?|Electricity|Natural gas|Hydrogen|Wind
+E|What is a secret word used to log in called?|Password|Username|Domain|Captcha
+E|Which vehicle type runs only on a battery and motor?|Electric vehicle|Diesel truck|Mild hybrid|Steam locomotive
+M|Who invented the World Wide Web in 1989?|Tim Berners-Lee|Vint Cerf|Marc Andreessen|Steve Wozniak
+M|Who is widely regarded as the first computer programmer, for her notes on the Analytical Engine?|Ada Lovelace|Grace Hopper|Katherine Johnson|Hedy Lamarr
+M|What does SQL primarily work with?|Relational databases|3D graphics|Audio files|Operating system kernels
+M|What does RAM stand for?|Random Access Memory|Rapid Action Module|Read Access Machine|Remote Application Memory
+M|Who created the Linux kernel?|Linus Torvalds|Richard Stallman|Dennis Ritchie|Ken Thompson
+M|In which decade was the first iPhone released?|2000s|1990s|2010s|1980s
+M|What does HTML stand for?|HyperText Markup Language|High Transfer Machine Language|Hyperlink Text Management Logic|Home Tool Markup Language
+M|What is the default port for HTTPS?|443|80|22|8080
+M|Which programming language is named after a British comedy group?|Python|Java|Ruby|Perl
+M|What does an API let software do?|Communicate with other software|Increase screen resolution|Cool the processor|Compress electricity
+M|Which observation predicted transistor counts doubling about every two years?|Moore's law|Metcalfe's law|Amdahl's law|Ohm's law
+M|Which company developed the ThinkPad before selling its PC business to Lenovo?|IBM|HP|Dell|Compaq
+M|What is phishing?|Tricking people into giving up information|Overloading a server with traffic|Encrypting files for ransom|Guessing passwords by brute force
+M|What does DNS do?|Translates domain names to IP addresses|Encrypts hard drives|Balances server power|Detects viruses
+M|Which James made major improvements to the steam engine in the 18th century?|James Watt|James Hargreaves|James Dyson|James Clerk Maxwell
+M|What was the first artificial satellite, launched in 1957?|Sputnik 1|Explorer 1|Vostok 1|Telstar
+M|What does GPU stand for?|Graphics Processing Unit|General Purpose Utility|Global Program Unit|Graphical Power Usage
+M|Which machine did Alan Turing help to break at Bletchley Park?|Enigma|ENIAC|Purple|Telex
+M|What does two-factor authentication add to a login?|A second proof of identity|A longer username|A faster connection|A backup copy of files
+M|Which company created the Java programming language?|Sun Microsystems|Oracle|Microsoft|Bell Labs
+M|What is open-source software?|Software whose source code is publicly available|Software with no user interface|Software that runs only online|Software without bugs
+M|What does "SaaS" stand for?|Software as a Service|Storage and a Server|System as a Source|Security as a Standard
+M|Which base does hexadecimal use?|16|8|12|60
+M|Which version control system did Linus Torvalds create in 2005?|Git|Subversion|Mercurial|CVS
+M|What does OCR technology do?|Turns images of text into editable text|Turns speech into music|Corrects camera exposure|Reads fingerprints
+M|Which early network, funded by the US Department of Defense, was a forerunner of the internet?|ARPANET|Ethernet|Minitel|Usenet
+M|What does lithium do in most phone batteries?|Its ions carry charge between electrodes|It cools the battery|It forms the casing|It generates light
+M|What is a DDoS attack?|Flooding a service with traffic from many sources|Stealing a laptop|Secretly recording keystrokes|Altering a database query
+M|Which company developed the PlayStation?|Sony|Nintendo|Sega|Microsoft
+M|What is the name of the AI program that beat Lee Sedol at Go in 2016?|AlphaGo|Deep Blue|Watson|Stockfish
+M|What material are most computer chips made from?|Silicon|Copper|Graphite|Aluminum
+M|What does "CAD" stand for in engineering?|Computer-Aided Design|Central Application Data|Calculated Area Dimension|Computer Access Device
+M|What does a compiler do?|Translates source code into lower-level code|Stores files in the cloud|Tests internet speed|Draws user interfaces
+H|Which company introduced the first commercial microprocessor, the 4004, in 1971?|Intel|AMD|Texas Instruments|Motorola
+H|What is the worst-case time complexity of binary search?|O(log n)|O(n)|O(n log n)|O(1)
+H|Who developed the first compiler, A-0, and contributed to COBOL?|Grace Hopper|Ada Lovelace|Margaret Hamilton|Jean Bartik
+H|What does the CAP theorem say a distributed system can't fully guarantee at once?|Consistency, availability and partition tolerance|Capacity, accuracy and performance|Caching, access and persistence|Concurrency, atomicity and parallelism
+H|Which 2017 paper introduced the transformer architecture?|Attention Is All You Need|Deep Residual Learning|ImageNet Classification with Deep CNNs|Playing Atari with Deep Reinforcement Learning
+H|In ACID database transactions, what does the D stand for?|Durability|Distribution|Dependency|Determinism
+H|Which data structure works on a last-in, first-out basis?|Stack|Queue|Heap|Linked list
+H|How many bits long is an IPv6 address?|128|32|64|256
+H|RSA encryption relies on the difficulty of which problem?|Factoring large integers|Sorting large lists|Finding shortest paths|Matching regular expressions
+H|Who invented the transistor in 1947 alongside Bardeen and Shockley?|Walter Brattain|Jack Kilby|Robert Noyce|Gordon Moore
+H|Which law estimates the maximum speedup from parallelizing part of a task?|Amdahl's law|Moore's law|Brooks's law|Conway's law
+H|Which law says adding people to a late software project makes it later?|Brooks's law|Conway's law|Parkinson's law|Goodhart's law
+H|Which law says systems mirror the communication structure of the organizations that build them?|Conway's law|Brooks's law|Postel's law|Hofstadter's law
+H|What does EUV stand for in chip manufacturing?|Extreme ultraviolet|Electronic ultra-voltage|Enhanced unit verification|Etched universal vacuum
+H|Which language did Dennis Ritchie create at Bell Labs?|C|Pascal|Lisp|Fortran
+H|What was the name of the 2014 OpenSSL bug that leaked server memory?|Heartbleed|Shellshock|Log4Shell|Spectre
+H|Which worm, discovered in 2010, targeted Iranian centrifuges?|Stuxnet|WannaCry|Conficker|ILOVEYOU
+H|What is the two's complement 8-bit representation of −1?|11111111|10000001|10000000|01111111
+H|Who wrote the 1948 paper that founded information theory?|Claude Shannon|John von Neumann|Norbert Wiener|Alan Turing
+H|In networking, which OSI layer handles routing between networks?|Layer 3 (Network)|Layer 2 (Data link)|Layer 4 (Transport)|Layer 7 (Application)
+H|What does a Merkle tree efficiently verify?|Integrity of large data sets|Speed of a processor|Strength of a password|Validity of HTML
+H|Which actress co-invented a frequency-hopping system patented in 1942?|Hedy Lamarr|Greta Garbo|Marlene Dietrich|Ingrid Bergman
+H|What is a zero-day vulnerability?|A flaw unknown to the vendor, with no patch available|A flaw fixed on release day|A virus that deletes itself daily|A flaw that only exists at midnight
+H|Which computer in 1946 is often called the first general-purpose electronic digital computer?|ENIAC|Colossus|UNIVAC I|Harvard Mark I
+H|Which sorting algorithm has an average time of O(n log n) but a worst case of O(n²)?|Quicksort|Merge sort|Heapsort|Bubble sort
+H|What does idempotent mean for an API operation?|Repeating it has the same effect as doing it once|It can be undone|It never fails|It runs in constant time
+H|Which space telescope launched on December 25, 2021?|James Webb Space Telescope|Hubble Space Telescope|Kepler|Spitzer
+H|Which problem did Alan Turing prove undecidable in 1936?|Halting problem|Traveling salesman problem|Knapsack problem|Dining philosophers problem
+H|Which French engineer devised the five-bit telegraph code whose name lives on in a data-rate unit?|Émile Baudot|Claude Chappe|Louis Breguet|Clément Ader
+H|What does "ETL" stand for in data engineering?|Extract, transform, load|Encrypt, transfer, log|Evaluate, test, launch|Export, tag, link
+H|Which quantum computing unit is the counterpart of the bit?|Qubit|Ket|Quark|Boson
+H|What does the Bessemer process mass-produce?|Steel|Ammonia|Aluminum|Glass
+H|Which process, developed by Haber and Bosch, transformed agriculture?|Making ammonia from nitrogen and hydrogen|Refining petroleum into diesel|Extracting sugar from beets|Pasteurizing milk

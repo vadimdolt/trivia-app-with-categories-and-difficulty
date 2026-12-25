@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fifty question trivia</title>
+<meta name="claude:search" content="A trivia quiz game with 1,000 multiple-choice questions in ten categories, including logical thinking, at easy, medium and hard levels. The player picks categories and difficulty, answers batches of 50, reveals each answer with a button and gets a tally after every batch. Red game-board look with a colored category wheel. Also known as a pub quiz, general knowledge test or quiz app.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d93a26,#2b0f0b);--on:#fff;--card:light-dark(#fff,#43201a);--ink:light-dark(#21110e,#fff1ea);--dim:light-dark(#6b534d,#d6b5aa);--line:light-dark(#dccfca,#74483e);--pop:#ffd23f;--ok:light-dark(#0a6b4b,#7fe0b8);--okbg:light-dark(#dcf5ea,#123d2e);--no:light-dark(#a81d2f,#ffb0a8);--nobg:light-dark(#fde5e4,#6b1f22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+#top{margin-bottom:14px}#rsp{margin:0 0 20px}
+main{max-width:1080px;margin:auto;padding:24px max(16px,3vw) 56px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,5vw,44px);line-height:1.05;color:var(--on)}
+h2{font-size:20px;line-height:1.25}
+button{font:600 16px/1.25 Lexend,system-ui,sans-serif;color:inherit;min-height:44px;border-radius:10px;border:2px solid var(--line);background:none;padding:10px 16px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #2f7bff;outline-offset:2px}
+button.go{background:var(--pop);border-color:var(--pop);color:#21110e;font-size:18px;padding:14px 24px}
+button.txt{border:0;padding:8px 4px;text-decoration:underline;text-underline-offset:3px;font-weight:400}
+.red{color:var(--on)}
+.panel{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,30px);margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.between{justify-content:space-between}
+.setup{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+#wheel{width:100%;max-width:340px;margin:auto;display:block}#wheel path{cursor:pointer}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin:12px 0 22px}
+.cats button{display:flex;align-items:center;gap:10px;text-align:left;font-weight:400;padding:8px 12px}
+.cats i{width:18px;height:18px;border-radius:5px;flex:none;border:2px solid var(--c)}
+.cats [aria-pressed=true]{border-color:var(--ink);font-weight:600}.cats [aria-pressed=true] i{background:var(--c)}
+.cats small{white-space:nowrap;margin-left:auto;font-size:13px;font-weight:400;color:var(--dim)}
+#swc i{background:var(--c)}
+.lv button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.dim{color:var(--dim);font-size:14px}
+label{display:flex;gap:10px;align-items:center;min-height:44px}input[type=checkbox]{width:22px;height:22px;accent-color:#d93a26;flex:none}
+.ticks{display:flex;gap:2px;margin:18px 0 0}.ticks i{flex:1;height:12px;background:rgb(255 255 255/.28);border-radius:2px}.ticks .d{background:#fff}.ticks .n{background:var(--pop)}
+#q{font-size:clamp(21px,3.2vw,30px);line-height:1.25;font-weight:600;margin:14px 0 22px;min-height:2.5em;outline:0}
+.opts{display:grid;gap:10px}
+.opts button{display:flex;gap:14px;align-items:center;text-align:left;width:100%;padding:12px 16px;font-weight:400;font-size:17px}
+.opts b{width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--card);display:grid;place-items:center;flex:none;font-size:15px}
+.opts em{margin-left:auto;font-style:normal;font-weight:600;font-size:14px;flex:none}
+.opts .sel{border-color:var(--ink);background:var(--pop);color:#21110e}.opts .sel b{background:#21110e;color:#fff}
+.opts .ok{border-color:var(--ok);background:var(--okbg);color:var(--ink)}.opts .ok em{color:var(--ok)}
+.opts .no{border-color:var(--no);background:var(--nobg);color:var(--ink)}.opts .no em{color:var(--no)}
+.opts button:disabled{cursor:default}
+#note{margin-top:16px;max-width:66ch}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px}.tag i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.big{font-size:clamp(68px,14vw,128px);line-height:1;font-weight:700;color:var(--on)}.big span{font-size:.45em}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px}
+.bar{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;margin-top:10px;font-size:15px}
+.bar u{display:block;height:16px;background:var(--line);border-radius:4px;overflow:hidden}.bar u i{display:block;height:100%;background:var(--c,#d93a26)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.miss{list-style:none;margin:8px 0 0;padding:0}.miss li{padding:14px 0;border-top:1px solid var(--line)}.miss p{max-width:70ch}
+.miss strong{color:var(--ok)}
+[hidden]{display:none!important}
+@media(max-width:700px){.setup{grid-template-columns:1fr}#wheel{max-width:230px}.cats{grid-template-columns:1fr}.bar{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.6em}.acts .go{width:100%}}
+</style></head><body><main>
+<div class="row between red" id="top"><p id="save" role="status"></p><button id="rs" aria-expanded="false" aria-controls="rsp">Reset</button></div>
+<div class="panel" id="rsp" hidden><h2>What should be reset?</h2><p class="dim" id="rsn" style="margin:4px 0 14px"></p><div class="row"><button class="go" id="reuse">Questions only, keep my scores</button><button id="reset">Erase everything</button><button class="txt" id="rsx">Cancel</button></div></div>
+<section id="home">
+ <h1>Fifty question trivia</h1>
+ <div class="panel" id="resume" hidden><div class="row between"><h2 id="rtext"></h2><button class="go" id="rgo">Resume batch</button></div></div>
+ <div class="panel setup">
+  <svg id="wheel" viewBox="-104 -104 208 208" role="img" aria-label="Category wheel. The buttons beside it make the same choices."></svg>
+  <div>
+   <div class="row between"><h2>Categories</h2><button class="txt" id="all"></button></div>
+   <div class="cats" id="cats"></div>
+   <h2>Difficulty</h2><p class="dim">Pick one level or combine them.</p>
+   <div class="row lv" id="lv" style="margin:10px 0 8px"></div>
+   <label><input type="checkbox" id="fill"> If a level runs short, fill up to 50 from the nearest level</label>
+   <div class="row acts" style="margin-top:14px"><button class="go" id="go" disabled>Loading questions…</button></div>
+   <p class="dim" id="mix" style="margin-top:10px" aria-live="polite"></p>
+  </div>
+ </div>
+ <div class="panel" id="life" hidden></div>
+</section>
+<section id="play" hidden>
+ <div class="row between red"><h2 id="pos"></h2><div class="row"><button id="sw" aria-expanded="false" aria-controls="swp">Change category</button><button class="txt" id="pause">Pause</button><button class="txt" id="end">End and tally</button></div></div>
+ <div class="ticks" id="ticks" aria-hidden="true"></div>
+ <div class="panel" id="swp" hidden><div class="row between"><h2>Switch to</h2><button class="txt" id="swx">Cancel</button></div><p class="dim" id="swn" aria-live="polite"></p><div class="cats" id="swc" style="margin-bottom:0"></div></div>
+ <div class="panel">
+  <span class="tag" id="tag"></span>
+  <p id="q" tabindex="-1"></p>
+  <div class="opts" id="opts"></div>
+  <p id="note" aria-live="polite"></p>
+  <div class="row between acts" style="margin-top:20px"><button class="go" id="act"></button><button class="txt" id="flag"></button></div>
+ </div>
+</section>
+<section id="tally" hidden></section>
+</main>
+<script>
+{
+const CATS=[['his','History','#b5532a'],['geo','Geography','#2387c9'],['sci','Science and nature','#2f9458'],['tec','Technology','#58687a'],['art','Literature and art','#c23b7e'],['ent','Film, TV and music','#e08a00'],['spo','Sports and games','#0f9a9a'],['biz','Business and economics','#8a6d1f'],['cul','Food, language, culture','#d1495b'],['log','Logical thinking','#4a55c7']];
+const LV=[['E','Easy'],['M','Medium'],['H','Hard']],SIZE=50;
+const $=i=>document.getElementById(i),cat=c=>CATS.find(x=>x[0]===c),lvn=l=>LV.find(x=>x[0]===l)[1];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const KEY='fifty-trivia-v1';
+// era: when questions were last put back; wipe: when everything was erased. Sync uses both so another device can't undo them.
+// seen: id -> 1 right / 0 missed. hist: finished batches. batch: the one in play.
+let S={u:0,view:'home',cfg:{cats:CATS.map(c=>c[0]),lv:['E','M','H'],fill:true},seen:{},hist:[],flags:[],batch:null,era:0,wipe:0},Q=[],by={},dirty=false,doc=null,ready=false,timer,busy=false,again=false;
+const load=o=>{if(o&&o.cfg&&o.seen)S={...S,...o}};
+try{load(JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+load(window.claude?.hot?.data?.S);
+window.claude?.hot?.snapshot?.(()=>({S}));
+
+function save(){S.u=Date.now();dirty=true;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(ready){clearTimeout(timer);timer=setTimeout(push,1200)}}
+async function push(){
+ if(busy){again=true;return}busy=true;
+ try{await doc.set({u:S.u,j:JSON.stringify(S)});$('save').textContent='Progress saved'}catch(e){$('save').textContent='Saved on this device only'}
+ busy=false;if(again){again=false;push()}
+}
+async function sync(){
+ try{
+  const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+  const id=user&&await user.id();if(!db||!id)throw 0;
+  doc=db.doc('data/users/'+id+'/progress');
+  const s=await doc.get();
+  if(!s.exists&&s.metadata?.fromCache)throw 0;
+  if(s.exists){
+   const r=JSON.parse(s.data().j);
+   const local=S,newer=!dirty&&r.u>=S.u;
+   const wipe=Math.max(r.wipe||0,local.wipe||0),era=Math.max(r.era||0,local.era||0),kept=x=>(x.era||0)===era?x.seen:{},flagged=x=>(x.wipe||0)===wipe?x.flags:[];
+   const ts=new Set(),hist=[...r.hist,...local.hist].filter(h=>h.t>wipe&&!ts.has(h.t)&&ts.add(h.t)).sort((a,b)=>a.t-b.t).slice(-200);
+   const [old,neu]=newer?[local,r]:[r,local];
+   S={...old,...neu,era,wipe,seen:{...kept(old),...kept(neu)},hist,flags:[...new Set([...flagged(r),...flagged(local)])]};
+   if(newer)draw();else if(S.view==='home')draw();
+  }
+  ready=true;$('save').textContent='Progress saved';
+  if(S.u)push();
+ }catch(e){$('save').textContent='Saved on this device only'}
+}
+
+function pick(size=SIZE,skip=[]){
+ const {cats,lv,fill}=S.cfg,out=[],used=new Set(skip);
+ // Deal one question per category in turn so every chosen category gets an equal share.
+ const deal=f=>{const piles=shuf(cats).map(c=>shuf(Q.filter(q=>q.c===c&&!used.has(q.id)&&f(q))));
+  while(out.length<size&&piles.some(p=>p.length))for(const p of piles)if(p.length&&out.length<size){const q=p.pop();used.add(q.id);out.push(q)}};
+ const isIn=q=>lv.includes(q.d),fresh=q=>!(q.id in S.seen);
+ const dist=q=>Math.min(...lv.map(l=>Math.abs('EMH'.indexOf(l)-'EMH'.indexOf(q.d))));
+ deal(q=>isIn(q)&&fresh(q));
+ if(fill){deal(q=>dist(q)===1&&fresh(q));deal(q=>dist(q)===2&&fresh(q))}
+ deal(q=>isIn(q)&&S.seen[q.id]===0);deal(isIn);
+ if(fill)deal(()=>true);
+ return out;
+}
+function start(list,retry){
+ S.batch={ids:shuf(list).map(q=>q.id),perm:list.map(()=>shuf([0,1,2,3])),res:[],pick:-1,shown:false,retry:!!retry};
+ S.view='play';save();draw();
+}
+const cur=()=>by[S.batch.ids[S.batch.res.length-(S.batch.shown?1:0)]];
+
+function home(){
+ const {cats,lv,fill}=S.cfg;
+ $('wheel').innerHTML=CATS.map(([id,n,c],i)=>{
+  const p=(r,k)=>{const a=(i+k)*Math.PI/5-Math.PI/2;return (r*Math.cos(a)).toFixed(2)+' '+(r*Math.sin(a)).toFixed(2)},on=cats.includes(id),r=on?100:78;
+  return `<path data-c="${id}" d="M0 0L${p(r,0)}A${r} ${r} 0 0 1 ${p(r,1)}Z" fill="${c}" opacity="${on?1:.28}" stroke="var(--card)" stroke-width="3"><title>${n}</title></path>`}).join('')+
+  `<circle r="36" fill="#ffd23f" stroke="var(--card)" stroke-width="3"/><text text-anchor="middle" y="11" font-size="32" font-weight="700" fill="#21110e" font-family="Lexend,sans-serif">50</text>`;
+ $('cats').innerHTML=CATS.map(([id,n,c])=>{const all=Q.filter(q=>q.c===id),s=all.filter(q=>q.id in S.seen).length;
+  return `<button id="c-${id}" data-c="${id}" style="--c:${c}" aria-pressed="${cats.includes(id)}"><i></i>${n}<small>${s?s+' of '+all.length:''}</small></button>`}).join('');
+ $('all').textContent=cats.length===CATS.length?'Clear all':'Select all';
+ $('lv').innerHTML=LV.map(([k,n])=>`<button id="l-${k}" data-l="${k}" aria-pressed="${lv.includes(k)}">${n}</button>`).join('');
+ $('fill').checked=fill;
+ const b=S.batch;$('resume').hidden=!b||!Q.length;
+ if(b)$('rtext').textContent=`Batch in progress: ${b.res.length} of ${b.ids.length} answered`;
+ if(Q.length){
+  const l=cats.length&&lv.length?pick():[],near=l.filter(q=>!lv.includes(q.d)).length,rep=l.filter(q=>q.id in S.seen).length;
+  $('go').disabled=!l.length;$('go').textContent=l.length?(b?'Start new batch of ':'Start batch of ')+l.length:'Start';
+  $('mix').textContent=!cats.length?'Pick at least one category.':!lv.length?'Pick at least one difficulty.':[b&&'Starting a new batch drops the one in progress from your history.',near&&`${near} of these come from the nearest level.`,rep&&`${rep} are repeats, with ones you missed first.`].filter(Boolean).join(' ');
+ }
+ const L=$('life'),seen=Object.keys(S.seen).filter(i=>by[i]);L.hidden=!S.hist.length&&!S.flags.length&&!seen.length;
+ if(!L.hidden){
+  const right=seen.filter(i=>S.seen[i]).length;
+  L.innerHTML=`<h2>Your record</h2><p>${seen.length} of ${Q.length} questions seen, ${right} right on the latest try.</p>`+
+  S.hist.slice(-8).reverse().map(h=>row(new Date(h.t).toLocaleDateString(undefined,{month:'short',day:'numeric'})+(h.retry?' retry':''),h.s,h.n)).join('')+
+  `<div class="row" style="margin-top:16px">${S.flags.length?`<button id="cf">Copy ${S.flags.length} flagged question${S.flags.length>1?'s':''}</button>`:''}</div>`;
+  if($('cf'))$('cf').onclick=e=>{const t=S.flags.map(i=>by[i]).filter(Boolean).map(q=>`${q.id}: ${q.q} (listed answer: ${q.a[0]})`).join('\n');navigator.clipboard.writeText(t).then(()=>e.target.textContent='Copied',()=>e.target.textContent='Copy was blocked')};
+ }
+}
+const row=(n,s,t,c)=>`<div class="bar"${c?` style="--c:${c}"`:''}><span>${esc(n)}</span><u><i style="width:${t?s/t*100:0}%"></i></u><span>${s} / ${t}</span></div>`;
+
+function play(focus){
+ const b=S.batch,q=cur(),n=b.res.length-(b.shown?1:0),perm=b.perm[n],right=perm.indexOf(0),last=n===b.ids.length-1;
+ $('pos').textContent=`Question ${n+1} of ${b.ids.length}`;
+ $('sw').hidden=b.res.length===b.ids.length;if($('sw').hidden)showSwitch(false);$('end').hidden=!b.res.length;$('end').textContent='End and tally';delete $('end').dataset.s;
+ $('ticks').innerHTML=b.ids.map((_,i)=>`<i class="${i<n?'d':i===n?'n':''}"></i>`).join('');
+ $('tag').style.setProperty('--c',cat(q.c)[2]);$('tag').innerHTML=`<i></i>${cat(q.c)[1]}, ${lvn(q.d).toLowerCase()}`;
+ $('q').textContent=q.q;
+ $('opts').innerHTML=perm.map((k,i)=>{const c=b.shown?(i===right?'ok':i===b.pick?'no':''):i===b.pick?'sel':'';
+  return `<button id="o${i}" data-i="${i}" class="${c}" ${b.shown?'disabled':`aria-pressed="${i===b.pick}"`}><b>${'ABCD'[i]}</b><span>${esc(q.a[k])}</span>${c==='ok'?`<em>${b.pick===i?'You got it':'Right answer'}</em>`:c==='no'?'<em>Your answer</em>':''}</button>`}).join('');
+ $('note').textContent=b.shown?(b.pick<0?'Counted as missed. ':'')+(q.n||''):'';
+ $('act').textContent=!b.shown?(b.pick<0?'Reveal without answering':'Reveal answer'):last?'See your tally':'Next question';
+ $('flag').textContent=S.flags.includes(q.id)?'Flagged, tap to undo':'Flag a bad question';
+ if(focus)$('q').focus({preventScroll:true});
+}
+function showSwitch(o){
+ $('swp').hidden=!o;$('sw').setAttribute('aria-expanded',o);if(!o)return;
+ const left=S.batch.ids.length-S.batch.res.length;
+ $('swn').textContent=`Replaces the ${left} question${left>1?'s':''} you haven't answered. Answers so far still count.`;
+ $('swc').innerHTML=`<button data-s="all" style="--c:var(--ink)"><i></i>All categories</button>`+CATS.map(([id,n,c])=>`<button data-s="${id}" style="--c:${c}" aria-pressed="${S.cfg.cats.length===1&&S.cfg.cats[0]===id}"><i></i>${n}</button>`).join('');
+}
+// Keep answered questions, deal the rest of the batch again from the new category.
+function switchTo(c){
+ const b=S.batch,old=S.cfg.cats,done=b.res.length;S.cfg.cats=c==='all'?CATS.map(x=>x[0]):[c];
+ const l=shuf(pick(b.ids.length-done,b.ids.slice(0,done)));
+ if(!l.length){S.cfg.cats=old;$('swn').textContent='No other questions there at your chosen difficulty.';return}
+ b.ids=[...b.ids.slice(0,done),...l.map(q=>q.id)];b.perm=[...b.perm.slice(0,done),...l.map(()=>shuf([0,1,2,3]))];
+ b.shown=false;b.pick=-1;b.retry=false;showSwitch(false);save();play(true);
+}
+function choose(i){const b=S.batch;if(b.shown)return;b.pick=i;save();play();$('o'+i).focus({preventScroll:true})}
+function act(){
+ showSwitch(false);
+ const b=S.batch;
+ if(!b.shown){const n=b.res.length,ok=b.pick>=0&&b.perm[n][b.pick]===0;b.res.push(b.pick<0?-1:b.perm[n][b.pick]);b.shown=true;S.seen[b.ids[n]]=ok?1:0;save();play();$('act').focus({preventScroll:true});return}
+ if(b.res.length===b.ids.length)return finish();
+ b.shown=false;b.pick=-1;save();play(true);scrollTo(0,0);
+}
+function finish(){
+ const b=S.batch,ids=b.ids.slice(0,b.res.length);
+ S.hist.push({t:Date.now(),s:b.res.filter(r=>r===0).length,n:ids.length,retry:b.retry});
+ S.hist=S.hist.slice(-200);
+ S.last={ids,res:b.res};S.batch=null;S.view='tally';save();draw();scrollTo(0,0);
+}
+function tally(){
+ const {ids,res}=S.last,qs=ids.map((id,i)=>({...by[id],r:res[i]})).filter(q=>q.q),s=qs.filter(q=>q.r===0).length,miss=qs.filter(q=>q.r!==0);
+ const grp=(k,v)=>{const g=qs.filter(q=>q[k]===v);return[g.filter(q=>q.r===0).length,g.length]};
+ const h=S.hist,prev=h.length>1?h[h.length-2]:null,pc=Math.round(s/qs.length*100),d=prev?pc-Math.round(prev.s/prev.n*100):0;
+ $('tally').innerHTML=`<h1>Batch tally</h1><p class="big">${s}<span> / ${qs.length}</span></p>
+ <p class="red">${pc}% right${prev?(d?`, ${Math.abs(d)} points ${d>0?'above':'below'} your last batch`:', level with your last batch'):''}</p>
+ <div class="row acts" style="margin-top:18px"><button class="go" id="next">Next batch</button>${miss.length?`<button class="red" id="retry">Retry ${miss.length} missed</button>`:''}<button class="red" id="chg">Change categories or difficulty</button></div>
+ <div class="panel two"><div><h2>By category</h2>${CATS.map(c=>[c,grp('c',c[0])]).filter(x=>x[1][1]).map(([c,g])=>row(c[1],g[0],g[1],c[2])).join('')}</div>
+ <div><h2>By difficulty</h2>${LV.map(l=>[l,grp('d',l[0])]).filter(x=>x[1][1]).map(([l,g])=>row(l[1],g[0],g[1])).join('')}</div></div>
+ ${miss.length?`<div class="panel"><h2>What you missed</h2><ul class="miss">${miss.map(q=>`<li><p>${esc(q.q)}</p><p><strong>${esc(q.a[0])}</strong> <span class="dim">${q.r<0?'No answer given':"You said: "+esc(q.a[q.r])}</span></p>${q.n?`<p class="dim">${esc(q.n)}</p>`:''}</li>`).join('')}</ul></div>`:''}`;
+ $('next').onclick=()=>{const l=pick();if(l.length)start(l);else go('home')};
+ if($('retry'))$('retry').onclick=()=>start(miss.map(q=>by[q.id]),true);
+ $('chg').onclick=()=>go('home');
+}
+function go(v){showSwitch(false);$('rsp').hidden=true;$('rs').setAttribute('aria-expanded',false);S.view=v;save();draw();scrollTo(0,0)}
+function draw(){
+ let v=S.view;if(v==='play'&&!S.batch||v==='tally'&&!S.last||!Q.length)v='home';
+ for(const s of['home','play','tally'])$(s).hidden=s!==v;
+ ({home,play,tally})[v]();
+}
+const showReset=o=>{$('rsp').hidden=!o;$('rs').setAttribute('aria-expanded',o);
+ const n=Object.keys(S.seen).length;$('rsn').textContent=n?`You have seen ${n} of ${Q.length||1000} questions. Either choice makes all of them available again. Erase everything also removes scores, flags and any batch in progress.`:'All questions are already available. Erase everything also removes scores, flags and any batch in progress.'};
+$('rs').onclick=()=>showReset($('rsp').hidden);$('rsx').onclick=()=>showReset(false);
+const wipe=all=>{S.seen={};S.era=Date.now();if(all){S.hist=[];S.flags=[];S.batch=null;S.last=null;S.wipe=S.era;S.view='home'}save();draw();showReset(false);$('rs').focus();
+ const m=$('rs');m.textContent=all?'Everything erased':'All 1,000 available again';setTimeout(()=>m.textContent='Reset',3000)};
+$('reuse').onclick=()=>wipe(false);$('reset').onclick=()=>wipe(true);
+const flip=(a,x)=>a.includes(x)?a.filter(y=>y!==x):[...a,x];
+const tapCat=e=>{const t=e.target.closest('[data-c]');if(!t)return;S.cfg.cats=flip(S.cfg.cats,t.dataset.c);save();home();$('c-'+t.dataset.c).focus({preventScroll:true})};
+$('cats').onclick=$('wheel').onclick=tapCat;
+$('all').onclick=()=>{S.cfg.cats=S.cfg.cats.length===CATS.length?[]:CATS.map(c=>c[0]);save();home()};
+$('lv').onclick=e=>{const l=e.target.dataset.l;if(!l)return;S.cfg.lv=flip(S.cfg.lv,l);save();home();$('l-'+l).focus({preventScroll:true})};
+$('fill').onchange=e=>{S.cfg.fill=e.target.checked;save();home()};
+$('go').onclick=()=>start(pick());$('rgo').onclick=()=>go('play');$('pause').onclick=()=>go('home');
+$('end').onclick=e=>{if(!e.target.dataset.s){e.target.dataset.s=1;e.target.textContent=`Tap again to end at ${S.batch.res.length}`;return}finish()};
+$('sw').onclick=()=>showSwitch($('swp').hidden);$('swx').onclick=()=>showSwitch(false);
+$('swc').onclick=e=>{const t=e.target.closest('[data-s]');if(t)switchTo(t.dataset.s)};
+$('opts').onclick=e=>{const t=e.target.closest('[data-i]');if(t)choose(+t.dataset.i)};
+$('act').onclick=act;
+$('flag').onclick=()=>{S.flags=flip(S.flags,cur().id);save();play()};
+addEventListener('keydown',e=>{
+ if($('play').hidden||e.ctrlKey||e.metaKey||e.altKey)return;
+ const i='1234'.indexOf(e.key)>=0?+e.key-1:'abcd'.indexOf(e.key.toLowerCase());
+ if(e.key.length===1&&i>=0&&i<4)choose(i);
+ else if(e.key==='Enter'&&!e.repeat&&!e.target.closest('#pause,#end,#flag,#sw,#swp,#top,#rsp')){e.preventDefault();if(S.batch.shown||S.batch.pick>=0)act()}
+});
+draw();
+fetch('questions.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{Q=j;by=Object.fromEntries(j.map(q=>[q.id,q]));draw();if(window.claude?.use)sync();else $('save').textContent='Saved on this device only'})
+ .catch(()=>{$('go').textContent='Questions did not load';$('mix').textContent='Reload the page to try again.'});
+}
+</script></body></html>

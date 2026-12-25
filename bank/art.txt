@@ -1,0 +1,100 @@
+E|Who wrote Romeo and Juliet?|William Shakespeare|Charles Dickens|Christopher Marlowe|Oscar Wilde
+E|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Vincent van Gogh
+E|Who wrote the Harry Potter series?|J. K. Rowling|J. R. R. Tolkien|Philip Pullman|Roald Dahl
+E|Which artist painted The Starry Night?|Vincent van Gogh|Claude Monet|Pablo Picasso|Paul Cézanne
+E|Which fictional detective lives at 221B Baker Street?|Sherlock Holmes|Hercule Poirot|Philip Marlowe|Father Brown
+E|In which museum does the Mona Lisa hang?|The Louvre|The Prado|The Uffizi|The British Museum
+E|Who wrote The Cat in the Hat?|Dr. Seuss|Eric Carle|Maurice Sendak|Shel Silverstein
+E|What three colors are the traditional primary colors in painting?|Red, yellow, blue|Red, green, blue|Orange, green, purple|Black, white, gray
+E|Who wrote A Christmas Carol?|Charles Dickens|Thomas Hardy|Mark Twain|Jane Austen
+E|Who sculpted the David that stands in Florence's Accademia?|Michelangelo|Donatello|Bernini|Auguste Rodin
+E|Which book features a boy who never grows up and lives in Neverland?|Peter Pan|Pinocchio|Oliver Twist|Treasure Island
+E|Who wrote The Hobbit?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Terry Pratchett
+E|Which artist co-founded Cubism and painted Guernica?|Pablo Picasso|Salvador Dalí|Henri Matisse|Joan Miró
+E|In Alice's Adventures in Wonderland, what does Alice follow down a hole?|White Rabbit|Cheshire Cat|Dormouse|March Hare
+E|Who wrote Pride and Prejudice?|Jane Austen|Emily Brontë|Mary Shelley|George Eliot
+E|What is the Japanese art of paper folding called?|Origami|Ikebana|Kabuki|Bonsai
+E|Which monster-maker is the title character of Mary Shelley's 1818 novel?|Victor Frankenstein|Count Dracula|Dr. Jekyll|Captain Nemo
+E|Who wrote The Adventures of Tom Sawyer?|Mark Twain|Herman Melville|Jack London|Edgar Allan Poe
+E|Which series includes The Lion, the Witch and the Wardrobe?|The Chronicles of Narnia|The Dark Is Rising|His Dark Materials|Earthsea
+E|Which Vatican chapel's ceiling did Michelangelo paint?|Sistine Chapel|Pauline Chapel|Niccoline Chapel|Clementine Chapel
+E|What is a person who writes plays called?|Playwright|Novelist|Columnist|Librarian
+E|In Moby-Dick, what kind of animal is Moby Dick?|Sperm whale|Great white shark|Giant squid|Polar bear
+E|Which pop artist made prints of Campbell's soup cans?|Andy Warhol|Roy Lichtenstein|Jackson Pollock|Keith Haring
+E|Who wrote The Hunger Games?|Suzanne Collins|Veronica Roth|Stephenie Meyer|Cassandra Clare
+E|What is a 14-line poem called?|Sonnet|Haiku|Limerick|Ode
+E|Who wrote the Winnie-the-Pooh stories?|A. A. Milne|Beatrix Potter|Kenneth Grahame|Lewis Carroll
+E|Which play features the line "To be, or not to be"?|Hamlet|Macbeth|Othello|King Lear
+E|What is a painting of a bowl of fruit usually called?|Still life|Landscape|Portrait|Fresco
+E|Which author created Count Dracula?|Bram Stoker|Mary Shelley|Edgar Allan Poe|H. P. Lovecraft
+E|In George Orwell's Animal Farm, which animals take charge?|Pigs|Horses|Sheep|Dogs
+E|Who is the hero of Homer's Odyssey?|Odysseus|Achilles|Hector|Aeneas
+E|Which Dutch artist cut off part of his own ear?|Vincent van Gogh|Rembrandt|Johannes Vermeer|Piet Mondrian
+E|Who wrote Charlie and the Chocolate Factory?|Roald Dahl|Enid Blyton|E. B. White|Judy Blume
+E|How many syllables does a traditional haiku have?|17|14|21|10
+M|Who wrote 1984?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells
+M|Who painted Girl with a Pearl Earring?|Johannes Vermeer|Rembrandt|Frans Hals|Jan van Eyck
+M|Who wrote To Kill a Mockingbird?|Harper Lee|Truman Capote|John Steinbeck|Flannery O'Connor
+M|Which Russian author wrote War and Peace?|Leo Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Ivan Turgenev
+M|Which art movement is Claude Monet most associated with?|Impressionism|Cubism|Surrealism|Baroque
+M|Who painted The Persistence of Memory, with its melting clocks?|Salvador Dalí|René Magritte|Max Ernst|Joan Miró
+M|Who wrote One Hundred Years of Solitude?|Gabriel García Márquez|Jorge Luis Borges|Isabel Allende|Pablo Neruda
+M|Who wrote The Great Gatsby?|F. Scott Fitzgerald|Ernest Hemingway|William Faulkner|John Steinbeck
+M|Which Norwegian artist created The Scream?|Edvard Munch|Gustav Klimt|Egon Schiele|Henrik Ibsen
+M|Who painted The Birth of Venus?|Sandro Botticelli|Titian|Raphael|Caravaggio
+M|Which novel begins "Call me Ishmael"?|Moby-Dick|Robinson Crusoe|Gulliver's Travels|The Old Man and the Sea
+M|Who wrote Don Quixote?|Miguel de Cervantes|Lope de Vega|Federico García Lorca|Dante Alighieri
+M|Which Mexican artist is known for her self-portraits?|Frida Kahlo|Georgia O'Keeffe|Tamara de Lempicka|Mary Cassatt
+M|Who designed the Guggenheim Museum in New York?|Frank Lloyd Wright|Frank Gehry|Le Corbusier|Ludwig Mies van der Rohe
+M|Who wrote Crime and Punishment?|Fyodor Dostoevsky|Leo Tolstoy|Nikolai Gogol|Mikhail Bulgakov
+M|Which Brontë sister wrote Wuthering Heights?|Emily|Charlotte|Anne|Maria
+M|Which Greek poet is credited with the Iliad?|Homer|Sophocles|Virgil|Hesiod
+M|Who wrote The Handmaid's Tale?|Margaret Atwood|Ursula K. Le Guin|Toni Morrison|Doris Lessing
+M|Which sculptor made The Thinker?|Auguste Rodin|Constantin Brâncuși|Alberto Giacometti|Henry Moore
+M|Who painted The Night Watch?|Rembrandt|Vermeer|Rubens|Frans Hals
+M|Which Spanish architect designed the Sagrada Família?|Antoni Gaudí|Santiago Calatrava|Rafael Moneo|Ricardo Bofill
+M|Who wrote Things Fall Apart?|Chinua Achebe|Wole Soyinka|Ngũgĩ wa Thiong'o|Ben Okri
+M|Who wrote Brave New World?|Aldous Huxley|George Orwell|Anthony Burgess|Yevgeny Zamyatin
+M|What is the technique of painting on wet plaster called?|Fresco|Tempera|Gouache|Encaustic
+M|Who is Agatha Christie's Belgian detective?|Hercule Poirot|Jules Maigret|Lord Peter Wimsey|C. Auguste Dupin
+M|Which Japanese artist made The Great Wave off Kanagawa?|Katsushika Hokusai|Utagawa Hiroshige|Kitagawa Utamaro|Yayoi Kusama
+M|Who wrote The Divine Comedy?|Dante Alighieri|Petrarch|Giovanni Boccaccio|Niccolò Machiavelli
+M|In which Shakespeare play do three witches appear?|Macbeth|The Tempest|A Midsummer Night's Dream|Hamlet
+M|Which American painted by dripping and pouring paint onto canvas?|Jackson Pollock|Mark Rothko|Edward Hopper|Willem de Kooning
+M|Who wrote The Old Man and the Sea?|Ernest Hemingway|Joseph Conrad|Jack London|Herman Melville
+M|Who painted American Gothic?|Grant Wood|Edward Hopper|Andrew Wyeth|Norman Rockwell
+M|Who wrote Beloved?|Toni Morrison|Alice Walker|Maya Angelou|Zora Neale Hurston
+M|Who wrote The Metamorphosis, in which a man wakes as an insect?|Franz Kafka|Thomas Mann|Hermann Hesse|Albert Camus
+H|Who wrote In Search of Lost Time?|Marcel Proust|Gustave Flaubert|Émile Zola|André Gide
+H|Who painted Las Meninas?|Diego Velázquez|Francisco Goya|El Greco|Bartolomé Murillo
+H|Which Roman poet wrote the Aeneid?|Virgil|Ovid|Horace|Lucretius
+H|Which novel by James Joyce takes place on June 16, 1904?|Ulysses|Dubliners|Finnegans Wake|A Portrait of the Artist as a Young Man
+H|Which school, founded in Weimar in 1919, reshaped modern design?|Bauhaus|De Stijl|Vienna Secession|Black Mountain College
+H|Who wrote The Tale of Genji?|Murasaki Shikibu|Sei Shōnagon|Matsuo Bashō|Yukio Mishima
+H|Which painter was known for tenebrism and The Calling of Saint Matthew?|Caravaggio|Tintoretto|Giotto|Annibale Carracci
+H|Who wrote The Master and Margarita?|Mikhail Bulgakov|Boris Pasternak|Vladimir Nabokov|Aleksandr Solzhenitsyn
+H|Who painted The Garden of Earthly Delights?|Hieronymus Bosch|Pieter Bruegel the Elder|Albrecht Dürer|Jan van Eyck
+H|Which poet wrote The Waste Land?|T. S. Eliot|Ezra Pound|W. B. Yeats|W. H. Auden
+H|Which play by Samuel Beckett features Vladimir and Estragon?|Waiting for Godot|Endgame|Krapp's Last Tape|Happy Days
+H|Who wrote Madame Bovary?|Gustave Flaubert|Honoré de Balzac|Stendhal|Guy de Maupassant
+H|Which Seurat technique builds images from small dots of color?|Pointillism|Fauvism|Sfumato|Impasto
+H|Whose 1917 "readymade" Fountain was a urinal?|Marcel Duchamp|Man Ray|Francis Picabia|Jean Arp
+H|Who wrote Invisible Man (1952), about a Black man's experience in America?|Ralph Ellison|Richard Wright|James Baldwin|Langston Hughes
+H|Which Austrian painted The Kiss (1907–08)?|Gustav Klimt|Egon Schiele|Oskar Kokoschka|Alphonse Mucha
+H|Who wrote Middlemarch?|George Eliot|Elizabeth Gaskell|Thomas Hardy|Anthony Trollope
+H|Which Argentine wrote the story collection Ficciones?|Jorge Luis Borges|Julio Cortázar|Adolfo Bioy Casares|Ernesto Sabato
+H|Which Persian epic was written by Ferdowsi?|Shahnameh|Rubaiyat|Masnavi|Gulistan
+H|Who is the narrator of Lolita?|Humbert Humbert|Charles Kinbote|Clare Quilty|Holden Caulfield
+H|What Italian term describes strong contrast of light and dark in painting?|Chiaroscuro|Contrapposto|Sfumato|Pentimento
+H|Who wrote Death of a Salesman?|Arthur Miller|Tennessee Williams|Eugene O'Neill|Edward Albee
+H|Which Nigerian was the first Black African to win the Nobel Prize in Literature?|Wole Soyinka|Chinua Achebe|Ben Okri|Chimamanda Ngozi Adichie
+H|Which architect designed the Sydney Opera House?|Jørn Utzon|Eero Saarinen|Oscar Niemeyer|Alvar Aalto
+H|Who painted The Arnolfini Portrait?|Jan van Eyck|Rogier van der Weyden|Hans Holbein the Younger|Hans Memling
+H|Which Dostoevsky novel includes the Grand Inquisitor chapter?|The Brothers Karamazov|The Idiot|Demons|Notes from Underground
+H|Who wrote Midnight's Children?|Salman Rushdie|V. S. Naipaul|Arundhati Roy|Vikram Seth
+H|Which Greek playwright wrote Medea?|Euripides|Sophocles|Aeschylus|Aristophanes
+H|Which movement did André Breton launch with a 1924 manifesto?|Surrealism|Dada|Futurism|Expressionism
+H|Which artist painted a series of 36 Views of Mount Fuji besides Hokusai?|Utagawa Hiroshige|Kitagawa Utamaro|Tōshūsai Sharaku|Suzuki Harunobu
+H|Whose sonnets are addressed to Laura?|Petrarch|Dante|Tasso|Ariosto
+H|Which novel opens "Happy families are all alike; every unhappy family is unhappy in its own way"?|Anna Karenina|Madame Bovary|Buddenbrooks|Fathers and Sons
+H|Who wrote The Canterbury Tales?|Geoffrey Chaucer|William Langland|John Gower|Thomas Malory

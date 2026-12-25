@@ -1,0 +1,100 @@
+E|What comes next: 2, 4, 6, 8, ?|10|9|12|11|Each number goes up by 2.
+E|What comes next: 1, 2, 4, 8, ?|16|12|10|14|Each number doubles.
+E|What comes next: 1, 4, 9, 16, ?|25|20|24|32|These are the squares 1², 2², 3², 4², so 5² = 25.
+E|All dogs are mammals. Rex is a dog. What must be true?|Rex is a mammal|All mammals are dogs|Rex is friendly|Some dogs are not mammals|Rex belongs to dogs, and every dog is a mammal.
+E|Hand is to glove as foot is to what?|Sock|Leg|Toe|Ring|A glove covers a hand; a sock covers a foot.
+E|Which one doesn't belong: apple, banana, carrot, pear?|Carrot|Apple|Banana|Pear|A carrot is a root vegetable; the others are fruits.
+E|Tom is taller than Ana. Ana is taller than Ben. Who is shortest?|Ben|Ana|Tom|Can't be known|The order is Tom, Ana, Ben.
+E|If today is Monday, what day is it in 10 days?|Thursday|Wednesday|Friday|Tuesday|Seven days brings you back to Monday, then three more is Thursday.
+E|A farmer has 17 sheep and all but 9 run away. How many are left?|9|8|17|0|"All but 9" means 9 stay.
+E|What comes next: 3, 6, 9, 12, ?|15|14|16|18|Each number goes up by 3.
+E|Which weighs more: a kilogram of feathers or a kilogram of steel?|They weigh the same|The steel|The feathers|It depends on the size|Both are exactly one kilogram.
+E|What letter comes next: A, C, E, G, ?|I|H|J|K|Skip one letter each time.
+E|Some months have 31 days. How many months have at least 28?|12|1|7|11|Every month has at least 28 days.
+E|What comes next: 100, 90, 80, 70, ?|60|65|50|55|Each number drops by 10.
+E|Bird is to nest as bee is to what?|Hive|Honey|Flower|Wing|It is where each one lives.
+E|You are running a race and pass the person in second place. What place are you in?|Second|First|Third|Fourth|You take the place of the person you passed.
+E|If 3 pencils cost $1.50, how much do 5 cost?|$2.50|$2.00|$3.00|$2.25|Each pencil costs $0.50.
+E|Which number doesn't belong: 2, 4, 7, 10?|7|2|4|10|It is the only odd number.
+E|It takes 5 minutes to boil one egg. How long to boil 3 eggs together in one pot?|5 minutes|15 minutes|8 minutes|3 minutes|They boil at the same time.
+E|Mary's father has three daughters: Ann, Beth and who?|Mary|Carol|Cathy|Dawn|Mary is the third daughter.
+E|If all squares are rectangles, which statement is true?|A shape that is not a rectangle is not a square|All rectangles are squares|No rectangle is a square|A shape that is not a square is not a rectangle|This is the contrapositive, which always holds.
+E|What comes next: 50, 45, 40, 35, ?|30|25|28|32|Each number drops by 5.
+E|A clock shows 3:00. What is the angle between the hands?|90°|45°|60°|120°|Each hour mark is 30° apart, so three marks is 90°.
+E|How many sides do two triangles and one square have in total?|10|7|9|12|3 + 3 + 4 = 10.
+E|If you take 2 apples from a pile of 5, how many do you have?|2|3|5|7|You have the 2 you took.
+E|Author is to book as composer is to what?|Symphony|Orchestra|Piano|Concert hall|It is the work each creates.
+E|What is half of 2 + 2, read as half of the whole sum?|2|3|1|4|2 + 2 = 4, and half of 4 is 2.
+E|The day before yesterday was Friday. What is tomorrow?|Monday|Sunday|Tuesday|Saturday|Today is Sunday, so tomorrow is Monday.
+E|What comes next: Z, Y, X, W, ?|V|U|T|A|The alphabet runs backward.
+E|If it rains, the match is canceled. The match was not canceled. What follows?|It did not rain|It rained|It might have rained|The match was postponed|If it had rained, the match would have been canceled.
+E|A box holds 4 red and 4 blue balls. How many must you take, unseen, to be sure of two the same color?|3|2|5|4|With two colors, a third ball must match one of the first two.
+E|Which one doesn't belong: circle, triangle, cube, square?|Cube|Circle|Triangle|Square|A cube is three-dimensional.
+E|A train leaves at 2:45 and arrives at 4:10. How long is the trip?|1 hour 25 minutes|1 hour 35 minutes|2 hours 25 minutes|1 hour 15 minutes|15 minutes to 3:00, then 1 hour 10 minutes.
+E|If A = 1, B = 2 and so on, what is the sum for CAB?|6|5|7|9|3 + 1 + 2 = 6.
+M|What comes next: 1, 1, 2, 3, 5, 8, ?|13|11|12|15|Each number is the sum of the previous two.
+M|A bat and ball cost $1.10. The bat costs $1.00 more than the ball. What does the ball cost?|$0.05|$0.10|$0.15|$0.01|Ball $0.05 and bat $1.05: a $1.00 difference.
+M|5 machines make 5 widgets in 5 minutes. How long do 100 machines take to make 100 widgets?|5 minutes|100 minutes|20 minutes|1 minute|Each machine makes one widget in 5 minutes.
+M|Lily pads double in area daily and cover a lake on day 48. On which day was it half covered?|Day 47|Day 24|Day 46|Day 36|Half covered is one doubling earlier.
+M|What comes next: 2, 6, 12, 20, 30, ?|42|40|36|44|The gaps are 4, 6, 8, 10, then 12.
+M|What comes next: 2, 3, 5, 7, 11, ?|13|12|14|15|These are the prime numbers.
+M|All roses are flowers. Some flowers fade quickly. What follows about roses fading quickly?|Nothing certain|All roses fade quickly|Some roses fade quickly|No roses fade quickly|The flowers that fade may not include any roses.
+M|A shirt is marked up 20%, then discounted 20%. How does the final price compare with the original?|4% lower|The same|4% higher|2% lower|1.2 × 0.8 = 0.96.
+M|What comes next: 81, 27, 9, 3, ?|1|0|2|1.5|Divide by 3 each time.
+M|How many handshakes occur if 6 people each shake hands once with everyone else?|15|30|36|12|6 × 5 ÷ 2 = 15.
+M|What is the angle between clock hands at 3:30?|75°|90°|105°|60°|The hour hand is at 105° and the minute hand at 180°.
+M|A car goes 60 km at 60 km/h and returns at 30 km/h. What is its average speed?|40 km/h|45 km/h|50 km/h|42 km/h|120 km in 3 hours is 40 km/h.
+M|If some A are B, and all B are C, what must be true?|Some A are C|All A are C|No A are C|All C are A|The A's that are B must also be C.
+M|Three boxes are all mislabeled: Apples, Oranges, Mixed. Which box should you draw one fruit from to label all three?|Mixed|Apples|Oranges|Any box|The "Mixed" box holds only one kind, so one fruit reveals it and the rest follow.
+M|What comes next: 1, 3, 6, 10, 15, ?|21|20|18|25|Triangular numbers: add 2, 3, 4, 5, then 6.
+M|A father is 4 times as old as his son. In 20 years he'll be twice as old. How old is the son now?|10|8|12|15|4s + 20 = 2(s + 20) gives s = 10.
+M|A coin lands heads 5 times in a row. If it's fair, what is the chance of heads next?|1/2|1/64|1/6|Less than 1/2|Each flip is independent.
+M|How many times do a clock's hands overlap in 12 hours?|11|12|10|24|They meet every 12/11 hours.
+M|A snail climbs 3 m each day and slips 2 m each night in a 10 m well. On which day does it get out?|Day 8|Day 10|Day 7|Day 9|After 7 days and nights it is at 7 m; on day 8 it climbs 3 m to the top.
+M|What letter comes next: O, T, T, F, F, S, S, ?|E|N|T|O|One, Two, Three, Four, Five, Six, Seven, Eight.
+M|If PAPER is coded QBQFS, how is BOOK coded?|CPPL|CPPK|ANNJ|DQQM|Each letter moves one forward.
+M|How many squares of any size are on a 3×3 grid?|14|9|10|13|9 + 4 + 1 = 14.
+M|You have a 3-liter and a 5-liter jug. What is the smallest number of steps (fill, pour, empty) to measure 4 liters?|6|4|5|8|Fill 5, pour to 3, empty 3, pour 2 across, fill 5, top up 3: 4 liters remain.
+M|"Every time I wash my car, it rains. So washing my car causes rain." What is the flaw?|Confusing correlation with causation|Attacking the person|Circular reasoning|False dilemma|Two things happening together doesn't show that one causes the other.
+M|"You're either with us or against us." Which fallacy is this?|False dilemma|Slippery slope|Straw man|Appeal to authority|It presents only two options when others exist.
+M|What is the chance of rolling a total of 7 with two fair dice?|1/6|1/12|7/36|1/7|6 of the 36 outcomes add up to 7.
+M|What comes next: 1, 8, 27, 64, ?|125|100|81|128|These are cubes: 5³ = 125.
+M|Pipe A fills a tank in 3 hours and pipe B in 6 hours. How long do they take together?|2 hours|4.5 hours|3 hours|1.5 hours|1/3 + 1/6 = 1/2 of the tank per hour.
+M|A drawer has 10 black and 10 white socks. How many must you take in the dark to be sure of a black pair?|12|3|11|2|In the worst case you take all 10 white socks first, then 2 black.
+M|Which statement is the exact negation of "All swans are white"?|At least one swan is not white|No swans are white|All swans are black|Most swans are not white|One counterexample is enough to make the original false.
+M|How many ways can 4 different books be arranged on a shelf?|24|16|12|64|4 × 3 × 2 × 1 = 24.
+M|What comes next: 3, 5, 9, 17, 33, ?|65|66|49|64|Double and subtract 1.
+M|You need to check "If a card has a vowel, its back has an even number." Cards show A, K, 4, 7. Which must you turn?|A and 7|A and 4|A only|All four|Only a vowel with an odd back can break the rule, so check A and 7.
+H|A test is 99% accurate for sick and healthy people. 1 in 1,000 people is sick. If you test positive, what is the chance you're sick?|About 9%|About 99%|About 50%|About 1%|Per 100,000 people: 99 true positives and 999 false positives, so 99/1,098.
+H|In the Monty Hall problem, what is your chance of winning if you switch?|2/3|1/2|1/3|3/4|Your first pick is right 1/3 of the time, so switching wins the other 2/3.
+H|You have 9 identical-looking balls, one of them heavier. What is the fewest balance weighings that guarantees finding it?|2|3|4|1|Each weighing splits the options three ways, and 3² = 9.
+H|You have 12 balls, one heavier or lighter. What is the fewest balance weighings that guarantees finding it?|3|4|2|5|24 possibilities fit within 3³ = 27 outcomes, and a known method achieves it.
+H|How many people are needed for a better than 50% chance that two share a birthday?|23|183|57|30|At 23 people the chance is about 50.7%.
+H|What comes next: 1, 11, 21, 1211, 111221, ?|312211|122211|212211|311221|Each term describes the last: three 1s, two 2s, one 1.
+H|100 closed lockers. Person n toggles every nth locker, for n from 1 to 100. How many end open?|10|50|25|9|Only perfect squares have an odd number of divisors.
+H|Four people cross a bridge at night, two at a time, with one torch. They take 1, 2, 5 and 10 minutes. What is the fastest total?|17 minutes|19 minutes|20 minutes|18 minutes|1&2 cross (2), 1 returns (1), 5&10 cross (10), 2 returns (2), 1&2 cross (2).
+H|Knights always tell the truth and knaves always lie. A says, "We are both knaves." What are A and B?|A is a knave, B is a knight|Both are knaves|A is a knight, B is a knave|Both are knights|A knight couldn't say it, so A lies, and so B must be a knight.
+H|Knights tell the truth, knaves lie. A says, "At least one of us is a knave." What are A and B?|A is a knight, B is a knave|Both are knights|Both are knaves|A is a knave, B is a knight|If A were a knave the statement would be true, which is impossible.
+H|A family has two children and at least one is a boy. What is the chance both are boys, assuming equal odds?|1/3|1/2|1/4|2/3|Of BB, BG and GB, only one is two boys.
+H|What is the sum of all whole numbers from 1 to 100?|5,050|5,000|10,100|4,950|100 × 101 ÷ 2.
+H|How many zeros does 100! (100 factorial) end with?|24|20|10|25|There are 20 multiples of 5, plus 4 extra for multiples of 25.
+H|With two eggs and 100 floors, how many drops guarantee finding the highest safe floor?|14|10|19|50|14 + 13 + … + 1 = 105, enough to cover 100 floors; 13 drops cover only 91.
+H|What is the probability of at least one six in four rolls of a fair die?|About 52%|About 67%|About 48%|About 44%|1 − (5/6)⁴ ≈ 0.518.
+H|A cube is painted, then cut into 27 equal small cubes. How many have exactly two painted faces?|12|8|6|18|One for each edge of the cube.
+H|What is the last digit of 7^100?|1|7|9|3|Last digits cycle 7, 9, 3, 1, and 100 is divisible by 4.
+H|How many different paths go from one corner of a 3×3 block grid to the opposite corner, moving only right and up?|20|18|9|27|Choose which 3 of the 6 moves go right.
+H|Which argument form is invalid?|If P then Q; Q; therefore P|If P then Q; P; therefore Q|If P then Q; not Q; therefore not P|P or Q; not P; therefore Q|This is affirming the consequent: Q could be true for another reason.
+H|"No one has disproved it, so it must be true." Which fallacy is this?|Appeal to ignorance|Begging the question|Red herring|Equivocation|Lack of disproof is not proof.
+H|"It must be true because it says so, and it never lies." Which fallacy is this?|Begging the question|Appeal to ignorance|False cause|Composition|The conclusion is assumed in the argument.
+H|A hospital treats easy and hard cases. It beats a rival in both groups but loses overall. What is this called?|Simpson's paradox|Zeno's paradox|Regression to the mean|Survivorship bias|A different mix of cases can reverse a trend when groups are combined.
+H|WWII analysts studied bullet holes on returning planes. Where did Abraham Wald suggest adding armor?|Where returning planes had few holes|Where returning planes had most holes|Evenly across the plane|Only on the wingtips|Planes hit in the undamaged-looking areas had not come back: survivorship bias.
+H|You have two ropes that each burn unevenly in 60 minutes. What time can you measure with both that isn't a multiple of 30?|45 minutes|40 minutes|50 minutes|20 minutes|Light one at both ends and the other at one end; after 30 minutes light its other end for 15 more.
+H|How many matches are played in a knockout tournament with 128 players to find one winner?|127|64|128|63|Every match knocks out one player and 127 must go.
+H|What is the next number: 4, 6, 12, 18, 30, 42, 60, ?|72|66|78|84|They sit between twin primes: 71 and 73 are next.
+H|A 100 kg melon is 99% water. It dries until it's 98% water. What does it weigh now?|50 kg|99 kg|98 kg|90 kg|The 1 kg of solids is now 2% of the total.
+H|If every statement on a list of 10 reads "Exactly n statements here are false" for n = 1 to 10, which is true?|The 9th|The 1st|The 10th|None of them|At most one can be true, so exactly nine are false.
+H|In the prisoner's dilemma played once, what is each player's dominant strategy?|Defect|Cooperate|Alternate|Choose at random|Defecting gives a better result whatever the other player does.
+H|How many triangles can be formed by choosing 3 corners of a regular hexagon?|20|6|18|24|Choosing 3 of 6 points gives 20, and no three are in a line.
+H|Among 13 people, what must be true?|At least two share a birth month|Exactly two share a birth month|Two share a birthday|Every month has a birthday|Pigeonhole principle: 13 people, 12 months.
+H|What is the expected number of fair coin flips needed to get two heads in a row?|6|4|3|8|Solving E = 1 + ½E + ½(1 + ½E) gives 6.
+H|Three switches are outside a closed room with one bulb inside. You may enter once. What makes it solvable?|Checking whether the bulb is warm|Turning on all three switches|Flipping two switches together|It isn't solvable|Leave one on for a while, turn it off, turn on a second: warm and off means the first.

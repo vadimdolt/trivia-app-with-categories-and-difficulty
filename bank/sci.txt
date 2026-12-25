@@ -1,0 +1,100 @@
+E|Which planet is known as the Red Planet?|Mars|Venus|Jupiter|Mercury
+E|What is the chemical formula for water?|H2O|CO2|O2|NaCl
+E|How many bones does a typical adult human have?|206|180|250|312
+E|What gas do plants absorb from the air for photosynthesis?|Carbon dioxide|Oxygen|Nitrogen|Hydrogen
+E|What is the closest star to Earth?|The Sun|Proxima Centauri|Sirius|Polaris
+E|What is the largest organ of the human body?|Skin|Liver|Brain|Lungs
+E|Which force pulls objects toward the Earth?|Gravity|Magnetism|Friction|Tension
+E|What is the largest animal ever known to have lived?|Blue whale|African elephant|Megalodon|Tyrannosaurus rex
+E|How many legs does a spider have?|8|6|10|12
+E|At what temperature does water boil at sea level?|100°C|90°C|120°C|80°C
+E|What is the largest planet in the solar system?|Jupiter|Saturn|Neptune|Earth
+E|Which organ pumps blood around the body?|Heart|Liver|Kidney|Lung
+E|What is the hardest naturally occurring mineral on the Mohs scale?|Diamond|Quartz|Topaz|Corundum
+E|What do bees collect to make honey?|Nectar|Sap|Dew|Resin
+E|What is the chemical symbol for gold?|Au|Ag|Go|Gd
+E|How long does Earth take to orbit the Sun?|About 365 days|About 30 days|About 24 hours|About 100 days
+E|Which animal is the fastest on land?|Cheetah|Lion|Pronghorn|Greyhound
+E|Which gas makes up most of Earth's atmosphere?|Nitrogen|Oxygen|Carbon dioxide|Argon
+E|What is a baby kangaroo called?|Joey|Cub|Kit|Calf
+E|Which part of a plant usually takes in water from the soil?|Roots|Leaves|Flowers|Stem
+E|What do we call animals that eat only plants?|Herbivores|Carnivores|Omnivores|Insectivores
+E|What is frozen carbon dioxide commonly called?|Dry ice|Black ice|Slush|Quicklime
+E|Which planet has the most prominent rings?|Saturn|Uranus|Neptune|Mars
+E|What is the center of an atom called?|Nucleus|Electron|Shell|Molecule
+E|Which blood cells help fight infection?|White blood cells|Red blood cells|Platelets|Stem cells
+E|What type of animal is a dolphin?|Mammal|Fish|Reptile|Amphibian
+E|Which sense organ contains the retina?|Eye|Ear|Nose|Tongue
+E|What is the process of a caterpillar becoming a butterfly called?|Metamorphosis|Evolution|Germination|Osmosis
+E|Which vitamin does skin make when exposed to sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+E|What is H2O in its solid state called?|Ice|Steam|Vapor|Fog
+E|Which bird is the largest living species?|Ostrich|Emu|Albatross|Condor
+E|What causes day and night on Earth?|Earth's rotation|Earth's orbit|The Moon's orbit|The Sun's rotation
+E|What instrument measures temperature?|Thermometer|Barometer|Hygrometer|Speedometer
+E|How many teeth does a full adult human set include?|32|28|36|24
+M|What is the powerhouse of the cell?|Mitochondrion|Ribosome|Nucleus|Golgi apparatus
+M|What is the approximate speed of light in a vacuum?|300,000 km per second|150,000 km per second|30,000 km per second|1,000,000 km per second
+M|Who developed the theory of general relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Galileo Galilei
+M|Which element has the atomic number 1?|Hydrogen|Helium|Oxygen|Lithium
+M|What is the pH of pure water at room temperature?|7|0|5|14
+M|Which scientist proposed evolution by natural selection in 1859's On the Origin of Species?|Charles Darwin|Gregor Mendel|Louis Pasteur|Jean-Baptiste Lamarck
+M|What is the most abundant element in the universe?|Hydrogen|Helium|Oxygen|Carbon
+M|Which organ produces insulin?|Pancreas|Liver|Gallbladder|Spleen
+M|What is the SI unit of force?|Newton|Joule|Watt|Pascal
+M|What type of rock forms from cooled magma or lava?|Igneous|Sedimentary|Metamorphic|Limestone
+M|Which scientist discovered penicillin in 1928?|Alexander Fleming|Louis Pasteur|Joseph Lister|Robert Koch
+M|Which planet rotates on its side, with an axial tilt of about 98 degrees?|Uranus|Neptune|Saturn|Venus
+M|What does DNA stand for?|Deoxyribonucleic acid|Dinucleic acid|Deoxyribose nitrogen acid|Dioxynuclear acid
+M|What is the chemical symbol for sodium?|Na|So|S|Sd
+M|Which mammals are the only ones capable of true powered flight?|Bats|Flying squirrels|Sugar gliders|Colugos
+M|What is the smallest unit of an element that keeps its chemical properties?|Atom|Proton|Molecule|Quark
+M|Which layer of the atmosphere contains most weather?|Troposphere|Stratosphere|Mesosphere|Thermosphere
+M|What are the building blocks of proteins?|Amino acids|Fatty acids|Nucleotides|Monosaccharides
+M|Which blood type is the universal red cell donor?|O negative|AB positive|A positive|B negative
+M|How many chromosomes do most human body cells contain?|46|23|48|44
+M|Which metal is liquid at room temperature?|Mercury|Lead|Tin|Zinc
+M|What is the study of fungi called?|Mycology|Botany|Virology|Entomology
+M|Which scale is widely used by scientists today to measure large earthquakes?|Moment magnitude scale|Beaufort scale|Mohs scale|Scoville scale
+M|What is the largest internal organ in the human body?|Liver|Stomach|Heart|Pancreas
+M|How many hearts does an octopus have?|3|1|2|8
+M|What is the longest bone in the human body?|Femur|Tibia|Humerus|Spine
+M|Which law states that every action has an equal and opposite reaction?|Newton's third law|Newton's first law|Hooke's law|Boyle's law
+M|What is the main gas found in the Sun?|Hydrogen|Oxygen|Nitrogen|Methane
+M|Which spacecraft carried the first humans to land on the Moon?|Apollo 11|Apollo 8|Gemini 4|Vostok 1
+M|What is the term for animals active mainly at night?|Nocturnal|Diurnal|Crepuscular|Dormant
+M|What is absolute zero in Celsius?|−273.15°C|−100°C|−459.67°C|−196°C
+M|Which part of the brain chiefly controls balance and coordination?|Cerebellum|Cerebrum|Hypothalamus|Hippocampus
+M|What kind of bond involves sharing electron pairs?|Covalent|Ionic|Metallic|Hydrogen
+H|What particle was confirmed at CERN in 2012?|Higgs boson|Graviton|Tau neutrino|Top quark
+H|What is the half-life of carbon-14, approximately?|5,730 years|1,200 years|57,300 years|4.5 billion years
+H|Which enzyme unwinds the DNA double helix during replication?|Helicase|Ligase|Polymerase|Primase
+H|Which element has the highest melting point of any metal?|Tungsten|Titanium|Platinum|Iron
+H|What is Avogadro's number, approximately?|6.022 × 10^23|3.14 × 10^8|6.626 × 10^−34|1.602 × 10^−19
+H|What does the Chandrasekhar limit describe?|Maximum mass of a stable white dwarf|Minimum mass of a galaxy|Size of the observable universe|Maximum speed of a pulsar
+H|Which boundary separates Earth's crust from its mantle?|Mohorovičić discontinuity|Gutenberg discontinuity|Lehmann discontinuity|Conrad boundary
+H|Which principle says position and momentum cannot both be known precisely?|Heisenberg uncertainty principle|Pauli exclusion principle|Equivalence principle|Le Chatelier's principle
+H|The painkiller ziconotide is derived from the venom of which animal?|Cone snail|Box jellyfish|Gila monster|Stonefish
+H|In which cell structure does the Krebs cycle take place in animals?|Mitochondrial matrix|Cytoplasm|Nucleolus|Smooth endoplasmic reticulum
+H|Which element is named after the Greek word for the Sun?|Helium|Selenium|Tellurium|Neon
+H|What is the most abundant metal in Earth's crust?|Aluminum|Iron|Copper|Calcium
+H|Who discovered the neutron in 1932?|James Chadwick|Ernest Rutherford|J. J. Thomson|Enrico Fermi
+H|Which moon of Saturn has a thick nitrogen atmosphere?|Titan|Enceladus|Europa|Triton
+H|Which X-ray crystallographer's Photo 51 helped reveal DNA's structure?|Rosalind Franklin|Dorothy Hodgkin|Barbara McClintock|Lise Meitner|Photo 51 was taken by Raymond Gosling working under Franklin.
+H|What is the term for the point in an orbit closest to the Sun?|Perihelion|Aphelion|Perigee|Zenith
+H|Which human hormone is released by the pineal gland and regulates sleep?|Melatonin|Cortisol|Serotonin|Adrenaline
+H|Which geological period came directly after the Jurassic?|Cretaceous|Triassic|Permian|Paleogene
+H|What quantity does the Planck constant relate to a photon's frequency?|Energy|Mass|Charge|Spin
+H|Which vitamin deficiency causes beriberi?|Vitamin B1 (thiamine)|Vitamin C|Vitamin B3 (niacin)|Vitamin K
+H|Which order of mammals lays eggs?|Monotremes|Marsupials|Xenarthrans|Rodents
+H|Which law relates gas pressure and volume at constant temperature?|Boyle's law|Charles's law|Avogadro's law|Dalton's law
+H|What is a recognizable star pattern, such as the Big Dipper, that is not an official constellation?|Asterism|Nebula|Cluster|Quasar
+H|Which quantity is measured in becquerels?|Radioactivity|Luminance|Magnetic flux|Capacitance
+H|Which bacterium was identified by Marshall and Warren as a cause of stomach ulcers?|Helicobacter pylori|Escherichia coli|Clostridioides difficile|Salmonella enterica
+H|What are Hox genes best known for controlling?|Body plan along the head-tail axis|Blood type|Eye color|Lactose digestion
+H|Which noble gas is most abundant in Earth's atmosphere?|Argon|Neon|Helium|Krypton
+H|Which effect explains the change in pitch of a passing siren?|Doppler effect|Coriolis effect|Compton effect|Zeeman effect
+H|Which supercontinent joined nearly all of Earth's land about 300 million years ago?|Pangaea|Rodinia|Columbia|Laurentia
+H|Which type of quark combination makes up a proton?|Two up, one down|One up, two down|Three up|Two down, one strange
+H|Which phylum do insects belong to?|Arthropoda|Mollusca|Annelida|Chordata
+H|Who formulated the laws of planetary motion using Tycho Brahe's data?|Johannes Kepler|Nicolaus Copernicus|Galileo Galilei|Christiaan Huygens
+H|What molecule carries amino acids to the ribosome?|Transfer RNA|Messenger RNA|Ribosomal RNA|DNA polymerase

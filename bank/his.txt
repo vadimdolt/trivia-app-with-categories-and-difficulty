@@ -1,0 +1,100 @@
+E|Who was the first President of the United States?|George Washington|John Adams|Thomas Jefferson|Benjamin Franklin
+E|In which year did World War II end?|1945|1939|1918|1950
+E|Which ancient civilization built the pyramids at Giza?|Egyptians|Romans|Aztecs|Persians
+E|Which ship sank in April 1912 after hitting an iceberg?|Titanic|Lusitania|Britannic|Bismarck
+E|Which wall came down in November 1989?|Berlin Wall|Hadrian's Wall|Great Wall of China|Walls of Constantinople
+E|Who was the first person to walk on the Moon?|Neil Armstrong|Buzz Aldrin|Yuri Gagarin|John Glenn
+E|Which country gave the Statue of Liberty to the United States?|France|Britain|Italy|Spain
+E|Julius Caesar was a leader of which ancient power?|Rome|Greece|Carthage|Persia
+E|What was the name of the ship that carried the Pilgrims to America in 1620?|Mayflower|Santa Maria|Endeavour|Golden Hind
+E|Who led the Nazi Party in Germany?|Adolf Hitler|Benito Mussolini|Joseph Stalin|Otto von Bismarck
+E|Which US President issued the Emancipation Proclamation?|Abraham Lincoln|Ulysses S. Grant|Andrew Jackson|James Madison
+E|Which queen gave her name to the Victorian era?|Queen Victoria|Queen Elizabeth I|Queen Anne|Queen Mary
+E|Which explorer reached the Americas in 1492 while sailing for Spain?|Christopher Columbus|Vasco da Gama|Ferdinand Magellan|Marco Polo
+E|Nelson Mandela became president of which country in 1994?|South Africa|Kenya|Nigeria|Zimbabwe
+E|Which revolution began in 1789 with the storming of the Bastille?|French Revolution|Russian Revolution|American Revolution|Industrial Revolution
+E|On which day in 1776 was the US Declaration of Independence adopted?|July 4|June 1|September 17|December 25
+E|Who was the British Prime Minister for most of World War II?|Winston Churchill|Neville Chamberlain|Clement Attlee|Anthony Eden
+E|What were the warriors of feudal Japan called?|Samurai|Spartans|Janissaries|Cossacks
+E|Which US naval base was attacked on December 7, 1941?|Pearl Harbor|Guantanamo Bay|Midway Atoll|San Diego
+E|Which leader is associated with nonviolent resistance to British rule in India?|Mahatma Gandhi|Jawaharlal Nehru|Indira Gandhi|Subhas Chandra Bose
+E|Which plague pandemic killed a large share of Europe's population in the 14th century?|Black Death|Spanish flu|Plague of Athens|Cholera
+E|Cleopatra ruled which country?|Egypt|Greece|Persia|Ethiopia
+E|The Cold War was mainly a rivalry between the United States and which other power?|Soviet Union|China|Germany|Japan
+E|Which French leader was defeated at Waterloo in 1815?|Napoleon Bonaparte|Louis XVI|Charles de Gaulle|Maximilien Robespierre
+E|Who delivered the "I Have a Dream" speech in 1963?|Martin Luther King Jr.|Malcolm X|John F. Kennedy|Jesse Jackson
+E|What were the seafaring raiders of early medieval Scandinavia called?|Vikings|Huns|Mongols|Moors
+E|Which volcano buried Pompeii in AD 79?|Vesuvius|Etna|Stromboli|Krakatoa
+E|In which US city was President John F. Kennedy assassinated?|Dallas|Houston|Washington, D.C.|Memphis
+E|Which war was fought between the Union and the Confederacy?|American Civil War|War of 1812|American Revolutionary War|Mexican-American War
+E|How many wives did Henry VIII have?|6|4|8|3
+E|Which empire did Genghis Khan found?|Mongol Empire|Ottoman Empire|Mughal Empire|Persian Empire
+E|Who became the first woman to serve as Prime Minister of the United Kingdom?|Margaret Thatcher|Theresa May|Liz Truss|Nancy Astor
+E|What did Rosa Parks refuse to do in Montgomery, Alabama, in 1955?|Give up her bus seat|Leave a lunch counter|Pay a poll tax|Leave a courtroom
+E|What was the main form of writing in ancient Egypt called?|Hieroglyphs|Cuneiform|Runes|Linear B
+M|In which year did the Norman conquest of England begin?|1066|1215|1415|987
+M|Which treaty formally ended World War I between Germany and the Allies?|Treaty of Versailles|Treaty of Paris|Treaty of Westphalia|Treaty of Tordesillas
+M|The assassination of which figure triggered the crisis that led to World War I?|Archduke Franz Ferdinand|Tsar Nicholas II|Kaiser Wilhelm II|King Umberto I
+M|Which English king agreed to Magna Carta in 1215?|King John|Richard I|Henry III|Edward I
+M|Which empire had Constantinople as its capital until 1453?|Byzantine Empire|Ottoman Empire|Holy Roman Empire|Persian Empire
+M|Who was the first Emperor of Rome?|Augustus|Julius Caesar|Nero|Tiberius
+M|Which conflict lasted from 1950 to 1953 and ended in an armistice?|Korean War|Vietnam War|Suez Crisis|Six-Day War
+M|What was the code name for the Allied invasion of Normandy?|Operation Overlord|Operation Barbarossa|Operation Market Garden|Operation Torch
+M|Which Soviet leader introduced glasnost and perestroika?|Mikhail Gorbachev|Leonid Brezhnev|Nikita Khrushchev|Boris Yeltsin
+M|Which civilization built Machu Picchu?|Inca|Maya|Aztec|Olmec
+M|The Rosetta Stone was key to deciphering which script?|Egyptian hieroglyphs|Cuneiform|Linear B|Mayan glyphs
+M|From which country did the United States buy Alaska in 1867?|Russia|Canada|Britain|Denmark
+M|Which US President resigned in 1974?|Richard Nixon|Lyndon B. Johnson|Gerald Ford|Jimmy Carter
+M|Which dynasty ruled China last, until 1912?|Qing|Ming|Tang|Song
+M|Which formerly enslaved general became the best-known leader of the Haitian Revolution?|Toussaint Louverture|Simón Bolívar|José Martí|Henri Dunant
+M|The Hundred Years' War was mainly fought between England and which country?|France|Spain|Scotland|Netherlands
+M|Which German city hosted the main war crimes trials of Nazi leaders in 1945–46?|Nuremberg|Berlin|Munich|Hamburg
+M|What was apartheid?|South Africa's system of racial segregation|Rhodesia's land reform|A Dutch trading policy|A Boer military code
+M|Which 1962 confrontation brought the US and USSR close to nuclear war?|Cuban Missile Crisis|Berlin Blockade|Bay of Pigs invasion|U-2 incident
+M|Which city was divided into American, British, French and Soviet sectors after WWII, besides Berlin?|Vienna|Prague|Budapest|Warsaw
+M|Who was the Carthaginian general who crossed the Alps with elephants?|Hannibal|Hamilcar|Scipio|Pyrrhus
+M|The Boxer Rebellion took place in which country?|China|Japan|Korea|India
+M|Which Mongol ruler founded China's Yuan dynasty?|Kublai Khan|Genghis Khan|Ögedei Khan|Timur
+M|In which year did the Russian Revolution bring the Bolsheviks to power?|1917|1905|1922|1914
+M|Which trade network linked China with the Mediterranean from antiquity?|Silk Road|Amber Road|Hanseatic League|Incense Route
+M|Who was the last Tsar of Russia?|Nicholas II|Alexander III|Peter the Great|Alexander II
+M|Which movement did Emmeline Pankhurst lead?|Women's suffrage|Abolition of slavery|Temperance|Irish home rule
+M|Which Mughal emperor commissioned the Taj Mahal?|Shah Jahan|Akbar|Aurangzeb|Babur
+M|Which battle of 1863 is often called the turning point of the American Civil War?|Gettysburg|Antietam|Bull Run|Shiloh
+M|What did the US 13th Amendment abolish?|Slavery|Poll taxes|Prohibition|Child labor
+M|Which South American leader helped free Venezuela, Colombia, Ecuador, Peru and Bolivia from Spain?|Simón Bolívar|José de San Martín|Bernardo O'Higgins|Pedro I
+M|Which US program sent aid to rebuild Western Europe after WWII?|Marshall Plan|New Deal|Lend-Lease|Truman Doctrine
+M|In which country did the Khmer Rouge seize power in 1975?|Cambodia|Laos|Vietnam|Thailand
+H|Which 1648 settlement ended the Thirty Years' War?|Peace of Westphalia|Peace of Augsburg|Treaty of Utrecht|Congress of Vienna
+H|Which battle in 1571 saw a Holy League fleet defeat the Ottoman navy?|Lepanto|Preveza|Actium|Navarino
+H|Which Babylonian king issued one of the best-known early law codes, around 1750 BC?|Hammurabi|Nebuchadnezzar II|Sargon|Ashurbanipal
+H|The Meiji Restoration in Japan began in which year?|1868|1854|1889|1905
+H|Which Byzantine emperor commissioned the present Hagia Sophia?|Justinian I|Constantine I|Heraclius|Basil II
+H|Who organized and led the Red Army as war commissar during the Russian Civil War?|Leon Trotsky|Joseph Stalin|Grigory Zinoviev|Nikolai Bukharin
+H|Which agreement of 1494 divided new lands between Spain and Portugal?|Treaty of Tordesillas|Treaty of Zaragoza|Treaty of Granada|Treaty of Utrecht
+H|Which Mali emperor is famous for a lavish pilgrimage to Mecca in 1324?|Mansa Musa|Sundiata Keita|Askia Muhammad|Sonni Ali
+H|The Defenestration of Prague in 1618 helped trigger which war?|Thirty Years' War|War of the Spanish Succession|Seven Years' War|Hussite Wars
+H|Which Athenian statesman led the city during its Golden Age and commissioned the Parthenon?|Pericles|Solon|Cleisthenes|Themistocles
+H|At which battle in 1187 did Saladin crush the Crusader army?|Hattin|Arsuf|Ain Jalut|Manzikert
+H|Which peace agreement ended Bosnia's war in 1995?|Dayton Accords|Oslo Accords|Good Friday Agreement|Camp David Accords
+H|Which English monarch was executed in 1649?|Charles I|James II|Charles II|Mary, Queen of Scots
+H|Who was US President during most of World War I?|Woodrow Wilson|Theodore Roosevelt|Warren G. Harding|William Howard Taft
+H|Which 1916 secret agreement planned the division of Ottoman lands between Britain and France?|Sykes–Picot|Balfour Declaration|Treaty of Sèvres|Entente Cordiale
+H|Which people did Vercingetorix lead against Julius Caesar?|Gauls|Goths|Britons|Dacians
+H|What was the capital of the Aztec Empire?|Tenochtitlan|Cusco|Chichén Itzá|Teotihuacan
+H|Which war was ended by the Treaty of Portsmouth in 1905?|Russo-Japanese War|Spanish-American War|First Sino-Japanese War|Boxer Rebellion
+H|Who was the Chinese admiral who led great treasure voyages in the early 15th century?|Zheng He|Sun Tzu|Koxinga|Yue Fei
+H|Which emperor split Roman rule into the Tetrarchy?|Diocletian|Constantine|Trajan|Marcus Aurelius
+H|The Peterloo Massacre of 1819 took place in which English city?|Manchester|Birmingham|Liverpool|Leeds
+H|Which country was the first to grant women the vote in national elections, in 1893?|New Zealand|Finland|Australia|Norway
+H|Who was the first Prime Minister of independent India?|Jawaharlal Nehru|Vallabhbhai Patel|Rajendra Prasad|Lal Bahadur Shastri
+H|Which battle of 1757 gave the East India Company control over Bengal?|Plassey|Buxar|Panipat|Assaye
+H|What did the Edict of Nantes (1598) grant in France?|Rights to Huguenots|Tax relief to nobles|Freedom to serfs|Independence to Navarre
+H|Which leader of Egypt's Free Officers movement became the country's president in 1956?|Gamal Abdel Nasser|Anwar Sadat|Hosni Mubarak|King Farouk
+H|Which country, formerly the Gold Coast, won independence from Britain in 1957?|Ghana|Nigeria|Sierra Leone|Gambia
+H|Which US Supreme Court case established judicial review in 1803?|Marbury v. Madison|McCulloch v. Maryland|Dred Scott v. Sandford|Plessy v. Ferguson
+H|Which dynasty did Hongwu found in 1368 after driving out the Mongols?|Ming|Qing|Song|Han
+H|Which naval battle in 1905 destroyed most of Russia's Baltic Fleet?|Tsushima|Jutland|Port Arthur|Yalu River
+H|Which conquistador led the overthrow of the Inca Empire?|Francisco Pizarro|Hernán Cortés|Pedro de Alvarado|Vasco Núñez de Balboa
+H|Who was the target of the Gunpowder Plot of 1605?|James I|Elizabeth I|Charles I|Henry VIII
+H|Which leader proclaimed the Republic of Turkey in 1923?|Mustafa Kemal Atatürk|Enver Pasha|Mehmed VI|İsmet İnönü

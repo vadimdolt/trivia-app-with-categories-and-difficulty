@@ -1,0 +1,100 @@
+E|Which country is sushi most associated with?|Japan|China|Thailand|Vietnam
+E|What is the main ingredient in guacamole?|Avocado|Tomato|Cucumber|Green pepper
+E|What language is mainly spoken in Brazil?|Portuguese|Spanish|French|English
+E|What is the holy book of Islam?|Quran|Torah|Vedas|Tripitaka
+E|Which festival of lights is celebrated by Hindus each autumn?|Diwali|Holi|Vesak|Eid al-Fitr
+E|Which nut is used to make marzipan?|Almond|Walnut|Cashew|Peanut
+E|What does "bonjour" mean in English?|Hello|Goodbye|Please|Thank you
+E|Which grain is used to make traditional Italian risotto?|Rice|Barley|Wheat|Corn
+E|In Greek mythology, who is king of the gods?|Zeus|Poseidon|Hades|Apollo
+E|How many letters are in the modern English alphabet?|26|24|25|28
+E|Which country does paella come from?|Spain|Italy|Mexico|Portugal
+E|What is tofu made from?|Soybeans|Chickpeas|Rice|Milk
+E|What is the opposite of "ancient"?|Modern|Old|Distant|Fragile
+E|Which holiday is celebrated in the US on the fourth Thursday of November?|Thanksgiving|Labor Day|Memorial Day|Halloween
+E|Which fruit is dried to make raisins?|Grapes|Plums|Figs|Cherries
+E|What is a word that means the same as another word called?|Synonym|Antonym|Homonym|Acronym
+E|Which language does the word "kindergarten" come from?|German|Dutch|French|Danish
+E|What is the traditional Scottish garment with a tartan pattern called?|Kilt|Toga|Sari|Poncho
+E|In Norse mythology, who wields the hammer Mjölnir?|Thor|Loki|Odin|Freyr
+E|Which cheese is traditionally used on a Neapolitan Margherita pizza?|Mozzarella|Cheddar|Gouda|Feta
+E|Which language has the most native speakers in the world?|Mandarin Chinese|English|Spanish|Hindi
+E|What is hummus mainly made from?|Chickpeas|Lentils|Eggplant|Kidney beans
+E|What does "adios" mean?|Goodbye|Good morning|Thank you|Sorry
+E|Which country do Brie and Roquefort cheeses come from?|France|Belgium|Switzerland|Italy
+E|What color are brides traditionally dressed in at many Western weddings?|White|Red|Blue|Yellow
+E|Which spice gives curry powder its yellow color?|Turmeric|Cumin|Cinnamon|Clove
+E|What is the Jewish day of rest called?|Shabbat|Lent|Ramadan|Purim
+E|Which drink is made by steeping leaves of Camellia sinensis?|Tea|Coffee|Cocoa|Cider
+E|Who is the Roman god of the sea?|Neptune|Mars|Jupiter|Vulcan
+E|What is the plural of "mouse", the animal?|Mice|Mouses|Mouse|Meese
+E|Which country celebrates Bastille Day?|France|Belgium|Canada|Haiti
+E|Which vegetable is the main ingredient in sauerkraut?|Cabbage|Turnip|Onion|Beet
+E|Which religion is centered on the teachings of Siddhartha Gautama?|Buddhism|Hinduism|Taoism|Sikhism
+E|Which meal does "brunch" combine with lunch?|Breakfast|Dinner|Supper|Tea
+M|What is the most expensive spice by weight?|Saffron|Vanilla|Cardamom|Cinnamon
+M|Which country did the dish pho come from?|Vietnam|Thailand|China|Laos
+M|What is the name for the fear of spiders?|Arachnophobia|Acrophobia|Agoraphobia|Claustrophobia
+M|Which writing system is used for Russian?|Cyrillic|Latin|Greek|Arabic
+M|What is the Korean dish of fermented vegetables called?|Kimchi|Bibimbap|Miso|Natto
+M|What is a word that reads the same backward called?|Palindrome|Anagram|Oxymoron|Portmanteau
+M|Which Greek hero was vulnerable only at his heel?|Achilles|Heracles|Perseus|Theseus
+M|In which month does the traditional Oktoberfest in Munich usually begin?|September|October|August|November
+M|What is the long-standing working language of Ethiopia's federal government?|Amharic|Swahili|Arabic|Hausa
+M|Which flower is traditionally used to decorate altars on Mexico's Day of the Dead?|Marigold|Rose|Lily|Tulip
+M|Which grain is Scotch single malt whisky made from?|Barley|Rye|Corn|Wheat
+M|What does the Latin phrase "carpe diem" mean?|Seize the day|Time flies|Know thyself|Let the buyer beware
+M|Who opened a box releasing evils in Greek myth?|Pandora|Persephone|Medusa|Circe
+M|Which language family does Finnish belong to?|Uralic|Germanic|Slavic|Turkic
+M|What are the two main ingredients of a classic roux?|Flour and fat|Eggs and sugar|Cream and wine|Butter and lemon
+M|What month-long fast is one of the Five Pillars of Islam?|Ramadan|Hajj|Lent|Muharram
+M|What is the holiest city in Sikhism?|Amritsar|Varanasi|Lahore|Delhi
+M|Which egg-based sauce is served on eggs Benedict?|Hollandaise|Béchamel|Velouté|Pesto
+M|What is the Egyptian god with a jackal's head called?|Anubis|Horus|Thoth|Set
+M|What is an oxymoron?|A phrase combining contradictory terms|An exaggerated claim|A repeated opening sound|A play on similar words
+M|Which country is the origin of feta cheese?|Greece|Turkey|Bulgaria|Italy
+M|What do we call a word made by blending two others, such as "smog"?|Portmanteau|Palindrome|Homophone|Acronym
+M|Which Indian garment is a long cloth draped around the body?|Sari|Kimono|Hanbok|Sarong
+M|What type of pasta is shaped like little ears?|Orecchiette|Farfalle|Penne|Conchiglie
+M|What is the traditional Japanese art of flower arranging?|Ikebana|Origami|Kintsugi|Sumi-e
+M|What gives bread made with sourdough starter its rise?|Wild yeast and bacteria|Baking soda|Beaten egg whites|Cream of tartar
+M|Which philosopher taught Alexander the Great?|Aristotle|Plato|Socrates|Epicurus
+M|Which philosopher wrote "I think, therefore I am"?|René Descartes|Immanuel Kant|David Hume|Baruch Spinoza
+M|What is the word for a group of lions?|Pride|Pack|Murder|Gaggle
+M|Which Italian city is famous for a carnival known for elaborate masks?|Venice|Rome|Turin|Palermo
+M|What is ceviche "cooked" with?|Citrus juice|Hot oil|Steam|Smoke
+M|Which Japanese broth base is made from kombu and bonito flakes?|Dashi|Ponzu|Mirin|Tonkatsu
+M|Which language has the words "hygge" and "smørrebrød"?|Danish|Dutch|Finnish|Icelandic
+H|Which language is considered an isolate, spoken in northern Spain and southwest France?|Basque|Catalan|Galician|Occitan
+H|Which of these is not one of Escoffier's classic mother sauces?|Pesto|Espagnole|Velouté|Béchamel
+H|What is the pungent compound in chili peppers called?|Capsaicin|Piperine|Allicin|Gingerol
+H|Which Norse event is the prophesied end of the gods?|Ragnarök|Valhalla|Yggdrasil|Bifröst
+H|Which philosopher proposed the categorical imperative?|Immanuel Kant|Jeremy Bentham|Friedrich Nietzsche|John Locke
+H|In linguistics, what is the smallest unit of meaning?|Morpheme|Phoneme|Grapheme|Syllable
+H|Who created the Korean alphabet, Hangul?|King Sejong|King Gwanggaeto|Admiral Yi|King Taejo
+H|What does the "umami" receptor mainly detect?|Glutamate|Sucrose|Quinine|Citric acid
+H|In Hinduism's Trimurti, which god is the preserver?|Vishnu|Brahma|Shiva|Indra
+H|Which reaction browns meat and bread, giving them flavor?|Maillard reaction|Krebs cycle|Saponification|Fermentation
+H|What is the Jewish coming-of-age ceremony for girls called?|Bat mitzvah|Bar mitzvah|Seder|Brit milah
+H|Which script did Michael Ventris decipher in 1952?|Linear B|Linear A|Rongorongo|Cuneiform
+H|What is a traditional Māori meeting ground called?|Marae|Haka|Pā|Hāngī
+H|What is a cooper's trade?|Making barrels|Making arrows|Mending shoes|Shoeing horses
+H|Which grape is the main one in red Burgundy?|Pinot Noir|Merlot|Cabernet Sauvignon|Syrah
+H|Which constructed language did L. L. Zamenhof publish in 1887?|Esperanto|Volapük|Interlingua|Lojban
+H|What is kintsugi?|Repairing pottery with gold-dusted lacquer|Carving wooden seals|Dyeing cloth with indigo|Writing with a brush
+H|Which Stoic was a Roman emperor and wrote Meditations?|Marcus Aurelius|Seneca|Epictetus|Hadrian
+H|What is the Zoroastrian holy text called?|Avesta|Upanishads|Popol Vuh|Zohar
+H|Which Maya text tells the K'iche' creation story?|Popol Vuh|Dresden Codex|Florentine Codex|Book of the Dead
+H|What is the ferryman of the Greek underworld called?|Charon|Cerberus|Minos|Thanatos
+H|What does the Bechdel test check in fiction?|Whether two women talk to each other about something other than a man|Whether a plot has three acts|Whether a hero has a flaw|Whether a story is historically accurate
+H|Which rhetorical device repeats a word at the start of successive clauses?|Anaphora|Epistrophe|Chiasmus|Litotes
+H|Which grain is injera traditionally made from?|Teff|Millet|Sorghum|Quinoa
+H|What does "schadenfreude" mean?|Pleasure at others' misfortune|Longing for the past|Fear of missing out|Weariness with the world
+H|Who proposed the "veil of ignorance" thought experiment in A Theory of Justice?|John Rawls|Robert Nozick|Thomas Hobbes|Peter Singer
+H|Which country is the birthplace of the Bahá'í Faith?|Iran|India|Iraq|Turkey
+H|What is the study of word origins called?|Etymology|Entomology|Semantics|Phonology
+H|Which cut is osso buco traditionally made from?|Veal shank|Pork belly|Lamb shoulder|Beef tongue
+H|Which Greek philosopher used the allegory of the cave?|Plato|Aristotle|Heraclitus|Diogenes
+H|Which Hindu epic contains the Bhagavad Gita?|Mahabharata|Ramayana|Rigveda|Puranas
+H|Which language did Yiddish mainly develop from?|Middle High German|Polish|Aramaic|Old Russian
+H|Who was the Sumerian hero of an epic about the search for immortality?|Gilgamesh|Enkidu|Marduk|Etana
